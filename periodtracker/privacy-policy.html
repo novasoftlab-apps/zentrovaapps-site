@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Ova handles your cycle records, Android permissions, exports, and Google Play purchase information.">
+  <title>Ova Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fffaf8;
+      --ink: #30172b;
+      --muted: #705d69;
+      --accent: #a11c47;
+      --line: #e4d4db;
+      --tint: #ffe0e3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: break-word;
+    }
+    header, main, footer {
+      width: min(100% - 2.5rem, 45rem);
+      margin-inline: auto;
+    }
+    header {
+      padding-block: 1.6rem 1.1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .wordmark {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      font: italic 2.25rem/1 Georgia, serif;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 1.25rem;
+      row-gap: 0.25rem;
+      font-size: 0.9375rem;
+    }
+    nav a { padding-block: 0.375rem; }
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+    [aria-current="page"] {
+      font-weight: 700;
+      text-decoration-thickness: 2px;
+    }
+    main { padding-block: 1.75rem 2.5rem; }
+    h1 {
+      margin: 0;
+      font: 400 clamp(2.25rem, 8vw, 3.5rem)/1.08 Georgia, serif;
+    }
+    h2 {
+      margin: 2rem 0 0.5rem;
+      font-size: 1.15rem;
+      line-height: 1.35;
+    }
+    p, ul, ol { margin: 0.75rem 0; }
+    li + li { margin-top: 0.45rem; }
+    .date, footer { color: var(--muted); font-size: 0.875rem; }
+    .summary {
+      margin-top: 1.25rem;
+      padding: 1rem 1.125rem;
+      border-radius: 1rem;
+      background: var(--tint);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-block: 1rem 1.5rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #261422;
+        --ink: #fff4f3;
+        --muted: #e3cad7;
+        --accent: #ffacb9;
+        --line: #67465e;
+        --tint: #48263e;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="wordmark">Ova</p>
+    <nav aria-label="Legal pages">
+      <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="subscription-policy.html">Subscription Policy</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="date">Last updated <time datetime="2026-12-17">December 17, 2026</time></p>
+    <p class="summary">Ova is an Android period and cycle tracker you can use without an Ova account. Your journal is stored on your device. You choose whether to import records from Health Connect, export a file, or share a cycle update.</p>
+
+    <section aria-labelledby="records">
+      <h2 id="records">Information Ova handles</h2>
+      <ul>
+        <li><strong>Cycle and journal records.</strong> Ova stores the period dates, flow, symptoms, pain, mood, sleep, activity, medicine logs, notes, and product changes you choose to enter. Depending on the tracking mode you use, records may also include ovulation tests, temperature readings, discharge, a due date, or postpartum and baby care notes.</li>
+        <li><strong>App settings.</strong> Ova keeps tracking preferences, reminder schedules, theme and widget choices, and your app lock setting on the device. Android verifies your screen lock or biometric credential when you enable app lock. Ova receives the authentication result.</li>
+        <li><strong>Membership information.</strong> If you use Google Play Billing, Ova checks purchase and subscription status and keeps a recent membership verification on the device. Google Play handles checkout and payment details. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+      </ul>
+      <p>Ova uses these records to show your calendar and history, calculate estimates, generate reports and summaries, and schedule reminders you enable. Ova’s guided cycle questions use local records on the device. Sample mode uses example records separately from your personal tracker.</p>
+    </section>
+
+    <section aria-labelledby="health-connect">
+      <h2 id="health-connect">Health Connect</h2>
+      <p>If you choose to import records, Ova asks Android for read permission for the categories you select. The available categories are period dates and flow, intermenstrual bleeding or spotting, and ovulation test results. Ova reads recent records for the import you request and shows a confirmation before saving a local copy. Ova’s Health Connect integration uses read access only.</p>
+      <p>You can revoke access at any time in Android’s Health Connect settings. Revoking permission ends future access. Copies you previously imported can be removed from Ova’s calendar and journal or through <strong>Profile &gt; Privacy &amp; data &gt; Delete my data</strong>.</p>
+    </section>
+
+    <section aria-labelledby="storage">
+      <h2 id="storage">Storage, reminders, and disclosure</h2>
+      <p>Ova encrypts its local journal using a key managed by Android Keystore. Optional encrypted backups use a passphrase you choose. The app stores your journal on your device and uses Google Play for subscription processing.</p>
+      <ul>
+        <li><strong>Exports and backups.</strong> You choose where to save CSV exports, PDF reports, and encrypted backups. The selected storage provider handles the copy you save there. CSV and PDF files can contain sensitive information and should be stored privately.</li>
+        <li><strong>Partner snapshots.</strong> If you choose to share a snapshot, you can preview the selected dates before picking a recipient or app through Android’s share sheet. A recipient can keep or forward a shared copy.</li>
+        <li><strong>Notifications and widgets.</strong> Reminders use a generic message. If you enable details on a widget, the selected details can appear on your home screen.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">Retention, deletion, and your choices</h2>
+      <p>Personal tracker records remain on the device until you edit or delete them, reset Ova’s app storage, or uninstall the app. You can export your records or erase them from <strong>Profile &gt; Privacy &amp; data</strong>. Delete copies saved in other apps or storage locations separately. Original records in Health Connect and billing records held by Google Play are managed through those services.</p>
+      <p>You can also contact the developer about privacy questions and rights available under applicable law. If you contact support, the developer uses the information you provide to respond to your request and retains it as needed to handle the request or meet legal obligations. For your privacy, keep health details out of your initial message.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Privacy contact</h2>
+      <p>This policy covers Ova, Android package <code>id.women.periodtracker</code>, provided by the developer identified on its Google Play listing.</p>
+      <p>For questions, use the developer contact details under <strong>App support</strong> on Ova’s Google Play listing. <a href="https://play.google.com/store/apps/details?id=id.women.periodtracker">Ova on Google Play</a></p>
+    </section>
+  </main>
+  <footer>Ova for Android</footer>
+</body>
+</html>
