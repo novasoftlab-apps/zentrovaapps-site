@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subscription Policy — Pure Scan — Zentrovaapps</title>
+  <meta name="description" content="Pro plans, free trials, billing, cancellation and refunds for the Pure Scan app by Zentrovaapps."/>
+  <link rel="canonical" href="https://zentrovaapps.com/purescan/subscription-policy.html"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0f;
+      --surface: #111118;
+      --border: #1e1e2e;
+      --accent: #6c63ff;
+      --accent2: #00e5ff;
+      --text: #e8e8f0;
+      --muted: #7a7a96;
+      --tag-bg: #1a1a28;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 5vw;
+      background: rgba(10,10,15,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+    .nav-link {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-family: 'Space Mono', monospace;
+      transition: color 0.2s;
+    }
+    .nav-link:hover { color: var(--accent2); }
+    .hero {
+      padding: 5rem 5vw 3rem;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 420px; height: 420px;
+      background: radial-gradient(circle, rgba(108,99,255,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-tag {
+      display: inline-block;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--accent2);
+      background: var(--tag-bg);
+      border: 1px solid rgba(0,229,255,0.2);
+      padding: 0.3rem 0.8rem;
+      border-radius: 2px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.4rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .hero-meta {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 1.2rem;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 0;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 5vw 6rem;
+    }
+    .toc {
+      padding: 3rem 2rem 3rem 0;
+      position: sticky;
+      top: 70px;
+      align-self: start;
+      height: fit-content;
+      border-right: 1px solid var(--border);
+    }
+    .toc-title {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .toc a {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.38rem 0;
+      border-left: 2px solid transparent;
+      padding-left: 0.8rem;
+      transition: all 0.2s;
+    }
+    .toc a:hover {
+      color: var(--text);
+      border-left-color: var(--accent);
+    }
+    .content {
+      padding: 3rem 0 3rem 3rem;
+      min-width: 0;
+    }
+    .section {
+      margin-bottom: 3.5rem;
+      padding-bottom: 3.5rem;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 80px;
+    }
+    .section:last-child {
+      border-bottom: none;
+    }
+    .section-num {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+    }
+    .section h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .section h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 1.8rem 0 0.6rem;
+    }
+    .section p {
+      color: #b8b8d0;
+      font-size: 0.95rem;
+      margin-bottom: 0.9rem;
+    }
+    .section ul {
+      list-style: none;
+      margin: 0.6rem 0 0.9rem 0;
+    }
+    .section ul li {
+      color: #b8b8d0;
+      font-size: 0.95rem;
+      padding: 0.3rem 0 0.3rem 1.4rem;
+      position: relative;
+    }
+    .section ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+    }
+    .section a { color: var(--accent2); }
+    .highlight-box {
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.2rem;
+      border-radius: 4px;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+      color: #c0c0dc;
+    }
+    .highlight-box.warning {
+      border-left-color: #ffb347;
+    }
+    .contact-block {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--tag-bg);
+      border: 1px solid rgba(108,99,255,0.3);
+      padding: 0.7rem 1.2rem;
+      border-radius: 4px;
+      margin-top: 0.5rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--accent2);
+      text-decoration: none;
+    }
+    .contact-block:hover { border-color: var(--accent2); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    footer p {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    footer a {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.2rem;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: var(--accent2); }
+    .table-wrap { overflow-x: auto; margin: 1rem 0 1.2rem; }
+    table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 420px; }
+    table.compare th, table.compare td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--border); color: #b8b8d0; }
+    table.compare th { font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+    table.compare td:first-child { color: var(--text); }
+    table.compare .pro { color: var(--accent2); }
+    .section a, .section p, .section li { overflow-wrap: anywhere; }
+    @media (max-width: 700px) {
+      .hero h1 { font-size: clamp(1.7rem, 9vw, 3.2rem); }
+      .layout { grid-template-columns: 1fr; }
+      .toc { display: none; }
+      .content { padding: 2rem 0; }
+      footer a { margin-left: 0; margin-right: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="https://zentrovaapps.com" class="logo">Zentrova<span>apps</span></a>
+  <a href="https://zentrovaapps.com" class="nav-link">← Back to Home</a>
+</nav>
+<div class="hero">
+  <div class="hero-tag">// Legal · Pure Scan</div>
+  <h1>Subscription <em>Policy</em></h1>
+  <p style="color:var(--muted);max-width:560px;font-size:0.95rem;">Everything about Pro: what it includes, plans, free trials, billing, cancelling and refunds, clearly explained.</p>
+  <div class="hero-meta">Last updated: December 2026 &nbsp;·&nbsp; Applies to the Pure Scan app for Android</div>
+</div>
+<div class="layout">
+  <aside class="toc">
+    <div class="toc-title">On this page</div>
+    <a href="#overview">Overview</a>
+    <a href="#includes">What Pro Includes</a>
+    <a href="#plans">Plans</a>
+    <a href="#trial">Free Trial</a>
+    <a href="#billing">Billing &amp; Renewal</a>
+    <a href="#cancel">How to Cancel</a>
+    <a href="#refunds">Refunds</a>
+    <a href="#restore">Restoring Pro &amp; New Devices</a>
+    <a href="#manage">Managing &amp; Switching Plans</a>
+    <a href="#changes">Changes to Pro</a>
+    <a href="#governing">Governing Law</a>
+    <a href="#contact">Contact &amp; Support</a>
+  </aside>
+  <main class="content">
+
+    <div class="section" id="overview">
+      <div class="section-num">01 —</div>
+      <h2>Overview</h2>
+      <p>Pure Scan is free to download and use. <strong>Pro</strong> is an optional subscription that removes ads and the daily limit on product checks, and adds Ask AI and custom QR styles. The Monthly and Yearly plans come with a <strong>3-day free trial</strong> for eligible users. Pro is sold and billed through <strong>Google Play</strong>.</p>
+      <div class="highlight-box">
+        💳 Zentrovaapps never sees or stores your payment details. All billing is handled by Google Play.
+      </div>
+    </div>
+
+    <div class="section" id="includes">
+      <div class="section-num">02 —</div>
+      <h2>What Pro Includes</h2>
+      <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th>Feature</th><th>Free</th><th>Pro</th></tr></thead>
+        <tbody>
+          <tr><td>Scan &amp; create QR codes and barcodes</td><td>Unlimited</td><td class="pro">Unlimited</td></tr>
+          <tr><td>Product checks (food &amp; skin care)</td><td>Daily limit shown in the app, plus 1 per rewarded ad</td><td class="pro">Unlimited</td></tr>
+          <tr><td>Snap a product (from pack photos)</td><td>Counts toward the daily limit</td><td class="pro">Unlimited</td></tr>
+          <tr><td>Ask AI about a product</td><td>—</td><td class="pro">Included</td></tr>
+          <tr><td>Custom QR styles (colors, shapes, logos)</td><td>One rewarded ad per styled code</td><td class="pro">Included, no ads</td></tr>
+          <tr><td>Ads</td><td>Banner, full-screen and optional rewarded ads</td><td class="pro">No ads</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>"Unlimited" means unlimited for normal personal use. To protect the service, our server limits how many requests can be made in a short time (see our <a href="terms-of-use.html">Terms of Use</a>).</p>
+    </div>
+
+    <div class="section" id="plans">
+      <div class="section-num">03 —</div>
+      <h2>Plans</h2>
+      <ul>
+        <li><strong>Weekly</strong>: billed every week, renews automatically, no free trial</li>
+        <li><strong>Monthly</strong>: billed every month, renews automatically</li>
+        <li><strong>Yearly</strong>: billed once a year, renews automatically, and costs less per month than Monthly</li>
+        <li><strong>Limited-time offers</strong>: from time to time we may offer a discounted first year on the Yearly plan. The offer price, how long it lasts, and the regular price it renews at are shown before you confirm</li>
+      </ul>
+      <p>The upgrade screen and the Google Play purchase screen show the exact price in your local currency, the billing period and any free trial before you buy. Prices may vary by country and may include taxes.</p>
+      <div class="highlight-box">
+        ℹ️ Pro applies only to this app. It doesn't unlock features in other Zentrovaapps apps. If you bought Lifetime access when it was offered, it stays valid; it is no longer sold.
+      </div>
+    </div>
+
+    <div class="section" id="trial">
+      <div class="section-num">04 —</div>
+      <h2>Free Trial</h2>
+      <p>Eligible users get a <strong>3-day free trial</strong> on the Monthly or Yearly plan. The app and Google Play show the trial, and the price that follows it, before you confirm.</p>
+      <ul>
+        <li>The trial starts when you confirm the subscription on Google Play</li>
+        <li>You are not charged during the trial and get all Pro features</li>
+        <li>When the trial ends, the subscription becomes paid at the price shown when you subscribed</li>
+        <li>To avoid being charged, cancel in Google Play before the trial ends</li>
+        <li>Google Play decides who is eligible, usually one free trial per Google account</li>
+      </ul>
+      <div class="highlight-box warning">
+        ⚠️ If you don't cancel before the trial ends, you will be charged for the first billing period. Cancelling later stops future renewals but doesn't refund the current period.
+      </div>
+    </div>
+
+    <div class="section" id="billing">
+      <div class="section-num">05 —</div>
+      <h2>Billing &amp; Renewal</h2>
+      <p>By subscribing, you authorize Google Play to charge your payment method each billing period until you cancel.</p>
+      <ul>
+        <li>Your subscription renews automatically at the end of each period unless you cancel before the renewal date</li>
+        <li>If the price changes, Google Play tells you in advance and, where required, asks you to accept the new price</li>
+        <li>If a payment fails, Google Play may retry it and keep Pro active for a short grace period. If payment can't be collected, the subscription is paused or cancelled</li>
+      </ul>
+      <div class="highlight-box">
+        📅 See your next renewal date in <strong>Google Play → Profile → Payments &amp; subscriptions → Subscriptions</strong>.
+      </div>
+    </div>
+
+    <div class="section" id="cancel">
+      <div class="section-num">06 —</div>
+      <h2>How to Cancel</h2>
+      <p>You can cancel at any time. You keep Pro until the end of the period you've paid for.</p>
+      <ul>
+        <li><strong>Step 1:</strong> Open the Google Play Store app</li>
+        <li><strong>Step 2:</strong> Tap your profile icon, top right</li>
+        <li><strong>Step 3:</strong> Tap <strong>Payments &amp; subscriptions → Subscriptions</strong></li>
+        <li><strong>Step 4:</strong> Select <strong>Pure Scan</strong></li>
+        <li><strong>Step 5:</strong> Tap <strong>Cancel subscription</strong> and follow the steps</li>
+      </ul>
+      <p>You can also manage subscriptions at <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a>.</p>
+      <div class="highlight-box warning">
+        ⚠️ Uninstalling the app does not cancel your subscription. Cancel in Google Play as described above.
+      </div>
+    </div>
+
+    <div class="section" id="refunds">
+      <div class="section-num">07 —</div>
+      <h2>Refunds</h2>
+      <p>Google Play processes all payments, so refunds follow Google Play's refund policy.</p>
+      <ul>
+        <li>Within 48 hours of a purchase, you can usually request a refund from Google Play on its <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">refund page</a></li>
+        <li>After 48 hours, email <a href="mailto:support@vexelapps.com">support@vexelapps.com</a> with your Google Play order number (it starts with "GPA.") and we will review your request</li>
+        <li>Eligibility is decided under Google Play's refund policy and applicable consumer law</li>
+      </ul>
+      <div class="highlight-box warning">
+        ⚠️ Cancelling stops future renewals; it doesn't refund the current period. If you get a refund, Pro ends.
+      </div>
+    </div>
+
+    <div class="section" id="restore">
+      <div class="section-num">08 —</div>
+      <h2>Restoring Pro &amp; New Devices</h2>
+      <p>Pro is linked to your Google Play account, not to the app. The app has no separate account.</p>
+      <ul>
+        <li>On a new phone or after reinstalling, sign in to Google Play with the same account. Pro comes back automatically, or tap <strong>Restore</strong> on the Pro screen</li>
+        <li>To keep Pro features safe from tampering, our server confirms your plan with Google Play when you use a Pro feature such as Ask AI. This sends your purchase token, not your name, email or payment details</li>
+        <li>If Pro doesn't show, open the app with an internet connection and tap <strong>Restore</strong>. If it still doesn't, contact us with your order number</li>
+      </ul>
+    </div>
+
+    <div class="section" id="manage">
+      <div class="section-num">09 —</div>
+      <h2>Managing &amp; Switching Plans</h2>
+      <ul>
+        <li><strong>View your plan:</strong> Google Play → Profile → Payments &amp; subscriptions → Subscriptions</li>
+        <li><strong>Change payment method:</strong> Google Play → Profile → Payments &amp; subscriptions → Payment methods</li>
+        <li><strong>Switch between Weekly, Monthly and Yearly:</strong> cancel your current plan in Google Play, then choose the other plan in the app after your current period ends</li>
+      </ul>
+    </div>
+
+    <div class="section" id="changes">
+      <div class="section-num">10 —</div>
+      <h2>Changes to Pro</h2>
+      <p>We may add, improve or change Pro features. Product checks depend on outside providers (such as product databases and Google's AI). If we permanently remove a core Pro feature, we will try to offer a reasonable alternative, and you can cancel at any time. Your rights under Google Play's refund policy and consumer law are not affected.</p>
+    </div>
+
+    <div class="section" id="governing">
+      <div class="section-num">11 —</div>
+      <h2>Governing Law</h2>
+      <p>This Subscription Policy is governed by the laws of Pakistan. Billing and payment are also governed by Google Play's Terms of Service.</p>
+      <p>Nothing in this policy limits your statutory rights as a consumer under the laws of your country.</p>
+    </div>
+
+    <div class="section" id="contact">
+      <div class="section-num">12 —</div>
+      <h2>Contact &amp; Support</h2>
+      <p>A question about Pro, a billing issue, or need help cancelling? Reach out:</p>
+      <p><strong>Zentrovaapps</strong><br/>Lahore, Punjab, Pakistan</p>
+      <a href="mailto:support@vexelapps.com" class="contact-block">✉ support@vexelapps.com</a>
+      <p style="margin-top:1rem;">We aim to reply within 48 hours. Include your Google Play order number for billing questions.</p>
+    </div>
+
+  </main>
+</div>
+<footer>
+  <p>© 2026 Zentrovaapps. All rights reserved.</p>
+  <div>
+    <a href="subscription-policy.html">Subscription Policy</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-of-use.html">Terms of Use</a>
+    <a href="https://zentrovaapps.com">Home</a>
+  </div>
+</footer>
+</body>
+</html>

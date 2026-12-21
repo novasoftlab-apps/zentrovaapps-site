@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terms of Use — Pure Scan — Zentrovaapps</title>
+  <meta name="description" content="Terms of Use for the Pure Scan app by Zentrovaapps, including product checks, AI results, Pro and acceptable use."/>
+  <link rel="canonical" href="https://zentrovaapps.com/purescan/terms-of-use.html"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0a0a0f;
+      --surface: #111118;
+      --border: #1e1e2e;
+      --accent: #6c63ff;
+      --accent2: #00e5ff;
+      --text: #e8e8f0;
+      --muted: #7a7a96;
+      --tag-bg: #1a1a28;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 5vw;
+      background: rgba(10,10,15,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+    .nav-link {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-family: 'Space Mono', monospace;
+      transition: color 0.2s;
+    }
+    .nav-link:hover { color: var(--accent2); }
+    .hero {
+      padding: 5rem 5vw 3rem;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 420px; height: 420px;
+      background: radial-gradient(circle, rgba(108,99,255,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-tag {
+      display: inline-block;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--accent2);
+      background: var(--tag-bg);
+      border: 1px solid rgba(0,229,255,0.2);
+      padding: 0.3rem 0.8rem;
+      border-radius: 2px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1.4rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .hero-meta {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 1.2rem;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 0;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 5vw 6rem;
+    }
+    .toc {
+      padding: 3rem 2rem 3rem 0;
+      position: sticky;
+      top: 70px;
+      align-self: start;
+      height: fit-content;
+      border-right: 1px solid var(--border);
+    }
+    .toc-title {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .toc a {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.38rem 0;
+      border-left: 2px solid transparent;
+      padding-left: 0.8rem;
+      transition: all 0.2s;
+    }
+    .toc a:hover {
+      color: var(--text);
+      border-left-color: var(--accent);
+    }
+    .content {
+      padding: 3rem 0 3rem 3rem;
+      min-width: 0;
+    }
+    .section {
+      margin-bottom: 3.5rem;
+      padding-bottom: 3.5rem;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 80px;
+    }
+    .section:last-child {
+      border-bottom: none;
+    }
+    .section-num {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+    }
+    .section h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .section h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 1.8rem 0 0.6rem;
+    }
+    .section p {
+      color: #b8b8d0;
+      font-size: 0.95rem;
+      margin-bottom: 0.9rem;
+    }
+    .section ul {
+      list-style: none;
+      margin: 0.6rem 0 0.9rem 0;
+    }
+    .section ul li {
+      color: #b8b8d0;
+      font-size: 0.95rem;
+      padding: 0.3rem 0 0.3rem 1.4rem;
+      position: relative;
+    }
+    .section ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+    }
+    .section a { color: var(--accent2); }
+    .highlight-box {
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.2rem;
+      border-radius: 4px;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+      color: #c0c0dc;
+    }
+    .highlight-box.warning {
+      border-left-color: #ffb347;
+    }
+    .contact-block {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--tag-bg);
+      border: 1px solid rgba(108,99,255,0.3);
+      padding: 0.7rem 1.2rem;
+      border-radius: 4px;
+      margin-top: 0.5rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--accent2);
+      text-decoration: none;
+    }
+    .contact-block:hover { border-color: var(--accent2); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    footer p {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    footer a {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.2rem;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: var(--accent2); }
+    .table-wrap { overflow-x: auto; margin: 1rem 0 1.2rem; }
+    table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 420px; }
+    table.compare th, table.compare td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--border); color: #b8b8d0; }
+    table.compare th { font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+    table.compare td:first-child { color: var(--text); }
+    table.compare .pro { color: var(--accent2); }
+    .section a, .section p, .section li { overflow-wrap: anywhere; }
+    @media (max-width: 700px) {
+      .hero h1 { font-size: clamp(1.7rem, 9vw, 3.2rem); }
+      .layout { grid-template-columns: 1fr; }
+      .toc { display: none; }
+      .content { padding: 2rem 0; }
+      footer a { margin-left: 0; margin-right: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="https://zentrovaapps.com" class="logo">Zentrova<span>apps</span></a>
+  <a href="https://zentrovaapps.com" class="nav-link">← Back to Home</a>
+</nav>
+<div class="hero">
+  <div class="hero-tag">// Legal · Pure Scan</div>
+  <h1>Terms of <em>Use</em></h1>
+  <p style="color:var(--muted);max-width:560px;font-size:0.95rem;">By using the app, you agree to these terms. We've written them to be clear and fair, so please read them.</p>
+  <div class="hero-meta">Last updated: December 2026 &nbsp;·&nbsp; Applies to the Pure Scan app for Android</div>
+</div>
+<div class="layout">
+  <aside class="toc">
+    <div class="toc-title">On this page</div>
+    <a href="#acceptance">Acceptance of Terms</a>
+    <a href="#app">The App</a>
+    <a href="#results">Product Results &amp; AI</a>
+    <a href="#pro">Free Plan &amp; Pro</a>
+    <a href="#license">License to Use</a>
+    <a href="#acceptable">Acceptable Use</a>
+    <a href="#content">Your Content</a>
+    <a href="#advertising">Advertising</a>
+    <a href="#purchases">In-App Purchases</a>
+    <a href="#thirdcontent">Third-Party Content &amp; Trademarks</a>
+    <a href="#ip">Intellectual Property</a>
+    <a href="#disclaimer">Disclaimer of Warranties</a>
+    <a href="#liability">Limitation of Liability</a>
+    <a href="#thirdparty">Third-Party Services</a>
+    <a href="#termination">Termination</a>
+    <a href="#changes">Changes to Terms</a>
+    <a href="#governing">Governing Law</a>
+    <a href="#contact">Contact Us</a>
+  </aside>
+  <main class="content">
+
+    <div class="section" id="acceptance">
+      <div class="section-num">01 —</div>
+      <h2>Acceptance of Terms</h2>
+      <p>By downloading, installing or using the <strong>Pure Scan</strong> app (the "app") by Zentrovaapps ("we," "our," or "us"), you agree to these Terms of Use. If you do not agree, please do not use the app.</p>
+      <p><strong>Age requirement:</strong> the app is intended for users aged 13 and older. By using it, you confirm that you are at least 13.</p>
+      <p>Your use of the app is also subject to our <a href="privacy-policy.html">Privacy Policy</a> and, if you buy Pro, our <a href="subscription-policy.html">Subscription Policy</a>. Ads are provided by Google AdMob and purchases by Google Play, under Google's own terms.</p>
+    </div>
+
+    <div class="section" id="app">
+      <div class="section-num">02 —</div>
+      <h2>The App</h2>
+      <p>The app is free to download. It lets you:</p>
+      <ul>
+        <li>Scan QR codes and barcodes, and create your own</li>
+        <li>Keep a history of codes you scanned and created</li>
+        <li>Check food and skin care products by barcode or pack photos, and ask AI about them</li>
+      </ul>
+      <p>Free users can check a limited number of new products each day and see ads. <strong>Pro</strong> is an optional subscription that removes ads and the daily limit, and adds Ask AI (see Section 04).</p>
+      <p>Features may change over time. Some depend on your device, camera, internet connection or third-party services.</p>
+    </div>
+
+    <div class="section" id="results">
+      <div class="section-num">03 —</div>
+      <h2>Product Results &amp; AI</h2>
+      <p>Product details come from public product databases, from the brand's or retailers' websites, from photos you send, and from AI (Google Gemini) that reads and summarizes them. Scores, ratings and labels are produced automatically.</p>
+      <div class="highlight-box warning">
+        ⚠️ <strong>Product results are for general information only.</strong> They can be incomplete, out of date or wrong: product recipes change, databases contain errors, and AI can misread a label or make mistakes. Always read the product's own pack before you buy or use it.
+      </div>
+      <ul>
+        <li><strong>Not medical or dietary advice:</strong> scores, allergen alerts, pregnancy and skin suitability notes and Ask AI answers are not medical, nutritional or dermatological advice. If you have an allergy, a health condition, or are pregnant, check the pack and ask a qualified professional</li>
+        <li><strong>Allergens:</strong> an allergen not shown in the app may still be in the product, including traces. Never rely on the app alone if you have an allergy</li>
+        <li><strong>Halal:</strong> the halal indication is an estimate from ingredients and labels. It is not a halal certification. "Certified" is shown only when a halal mark was read on a pack photo, and even then the app cannot verify the certifier. For religious decisions, check the certification on the pack or with a halal authority</li>
+        <li><strong>Estimated scores:</strong> when nutrition data is missing, the score is an estimate and the app says so</li>
+        <li><strong>Product images and names</strong> may come from third-party sites and may not show the exact version you have</li>
+      </ul>
+      <p>If you find wrong information, use "Report wrong info" in the app or email us, and we will look into it.</p>
+    </div>
+
+    <div class="section" id="pro">
+      <div class="section-num">04 —</div>
+      <h2>Free Plan &amp; Pro</h2>
+      <ul>
+        <li><strong>Free plan:</strong> a set number of new product checks per day, shown in the app, plus optional rewarded ads that each give an extra check. Opening a product you've already checked is free. Plain QR codes and barcodes are always free; a code with custom styles (colors, background, shapes, logos) needs a rewarded ad</li>
+        <li><strong>Pro:</strong> unlimited product checks, unlimited "Snap a product", Ask AI, custom QR styles, and no ads</li>
+        <li><strong>Fair use:</strong> "unlimited" means unlimited for normal personal use. To protect the service for everyone, our server limits how many requests can be made in a short time, and may refuse automated or abusive use</li>
+      </ul>
+      <p>Pro is billed through Google Play as described in our <a href="subscription-policy.html">Subscription Policy</a>.</p>
+    </div>
+
+    <div class="section" id="license">
+      <div class="section-num">05 —</div>
+      <h2>License to Use</h2>
+      <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use the app for personal, non-commercial purposes on devices you own or control.</p>
+      <p>You may not:</p>
+      <ul>
+        <li>Copy, modify or create derivative works of the app</li>
+        <li>Reverse-engineer, decompile or disassemble the app, except where the law allows it</li>
+        <li>Sell, rent, lease or sublicense the app</li>
+        <li>Remove or alter copyright, trademark or other notices</li>
+        <li>Get around, disable or interfere with ads, the free-plan limits, or purchase checks</li>
+      </ul>
+    </div>
+
+    <div class="section" id="acceptable">
+      <div class="section-num">06 —</div>
+      <h2>Acceptable Use</h2>
+      <p>You agree to use the app only for lawful purposes. You must not:</p>
+      <ul>
+        <li>Create or share codes that link to malware, scams, phishing, illegal content or misleading websites</li>
+        <li>Access our product service other than through the app, or use scripts, bots or automated tools to send requests to it</li>
+        <li>Extract, scrape or resell product results or AI answers in bulk</li>
+        <li>Send photos or text that are illegal, that you don't have the right to share, or that contain other people's personal information</li>
+        <li>Try to make the AI produce harmful content, or to get around its limits</li>
+        <li>Try to gain unauthorized access to our systems, or interfere with or overload them</li>
+      </ul>
+    </div>
+
+    <div class="section" id="content">
+      <div class="section-num">07 —</div>
+      <h2>Your Content</h2>
+      <p>Codes you create and photos you take remain yours.</p>
+      <p>When you send pack photos or questions, you give us permission to process them, and to pass them to our service providers (such as Google Gemini), only to give you the result. We never publish your photos or your questions. If a product isn't in any public database, the product details read from your photos (such as its name, brand and ingredients, never the photos themselves) may be added to our shared product database and shown to other users as "Community photos". You confirm that you have the right to send them.</p>
+      <p>Star ratings you give products are shown to other users only as part of each product's average rating and number of ratings. Don't try to manipulate ratings, for example with scripts, modified apps or many installs; we may limit or remove ratings that look automated.</p>
+      <p>You are responsible for the codes you create and share.</p>
+    </div>
+
+    <div class="section" id="advertising">
+      <div class="section-num">08 —</div>
+      <h2>Advertising</h2>
+      <p>Free users see ads from Google AdMob. By using the app, you acknowledge that:</p>
+      <ul>
+        <li>Ads may appear as banners, full-screen ads when the app opens, after a product check and occasionally between screens, and optional rewarded ads</li>
+        <li>Google selects the ads; we do not control which specific ads are shown</li>
+        <li>Google may use your advertising ID to personalize ads where allowed and where you have given any required consent; you can change this in <strong>Settings → Privacy choices</strong></li>
+        <li>A rewarded ad's reward (an extra product check, or a custom-styled code) is given only after the ad is completed, and depends on an ad being available</li>
+        <li>Ads may take you to third-party websites or apps, which we are not responsible for</li>
+      </ul>
+    </div>
+
+    <div class="section" id="purchases">
+      <div class="section-num">09 —</div>
+      <h2>In-App Purchases</h2>
+      <ul>
+        <li>Pro is a subscription sold through Google Play and subject to Google Play's terms</li>
+        <li>The price, billing period and any free trial are shown in the app and on Google Play before you confirm</li>
+        <li>Subscriptions renew automatically until you cancel in Google Play</li>
+        <li>Free trials turn into paid subscriptions unless you cancel before the trial ends</li>
+        <li>Refunds follow Google Play's refund policy and applicable consumer law</li>
+        <li>Pro unlocks the features described in the app at the time of purchase, in this app only</li>
+      </ul>
+      <div class="highlight-box warning">
+        ⚠️ Uninstalling the app does not cancel your subscription. Cancel in Google Play to stop future charges. See our <a href="subscription-policy.html">Subscription Policy</a>.
+      </div>
+    </div>
+
+    <div class="section" id="thirdcontent">
+      <div class="section-num">10 —</div>
+      <h2>Third-Party Content &amp; Trademarks</h2>
+      <p>Product names, brands, logos and pictures shown in the app belong to their owners. They are shown only to identify products, and their owners do not endorse the app or its scores. Product data from Open Food Facts, Open Beauty Facts and Open Products Facts is available under the Open Database License.</p>
+      <p>We are not responsible for the content of websites or apps reached through scanned codes, product links or ads. Check a link before you open it.</p>
+    </div>
+
+    <div class="section" id="ip">
+      <div class="section-num">11 —</div>
+      <h2>Intellectual Property</h2>
+      <p>The app, including its code, design, graphics, logos and icons, is owned by Zentrovaapps and protected by intellectual property laws.</p>
+    </div>
+
+    <div class="section" id="disclaimer">
+      <div class="section-num">12 —</div>
+      <h2>Disclaimer of Warranties</h2>
+      <p>To the extent permitted by law, the app is provided "AS IS" and "AS AVAILABLE" without warranties of any kind, including:</p>
+      <ul>
+        <li>Merchantability or fitness for a particular purpose</li>
+        <li>Uninterrupted, error-free or secure operation</li>
+        <li>The accuracy, completeness or reliability of product results, scores, allergen, halal or suitability information, or AI answers</li>
+        <li>That every code can be scanned, or that content reached through a scanned code is safe</li>
+      </ul>
+      <p>We may change, suspend or discontinue features, including product checks if a provider stops working. If we permanently remove a Pro feature, we will try to offer a reasonable alternative, and your rights under Google Play's refund policy and consumer law are not affected.</p>
+    </div>
+
+    <div class="section" id="liability">
+      <div class="section-num">13 —</div>
+      <h2>Limitation of Liability</h2>
+      <p>To the fullest extent permitted by law, Zentrovaapps is not liable for any indirect, incidental, special, consequential or punitive damages arising from your use of, or inability to use, the app. This includes damages arising from:</p>
+      <ul>
+        <li>Relying on product results, scores, allergen, halal or suitability information, or AI answers</li>
+        <li>Websites, content or files reached through scanned codes or ads</li>
+        <li>Loss of history or other data stored on your device</li>
+        <li>Purchases made on your device by someone else</li>
+      </ul>
+      <p>Our total liability for all claims is limited to the amount you paid us for the app in the twelve months before the claim (or $5 USD if you made no purchase). Nothing in these Terms limits liability that cannot be limited by law.</p>
+    </div>
+
+    <div class="section" id="thirdparty">
+      <div class="section-num">14 —</div>
+      <h2>Third-Party Services</h2>
+      <p>The app uses Google ML Kit, Google Gemini API, Google AdMob and User Messaging Platform, Google Play Billing, Cloudflare, and the Open Food Facts databases. Each has its own terms and privacy policy, listed in our <a href="privacy-policy.html">Privacy Policy</a>. We are not responsible for their practices.</p>
+    </div>
+
+    <div class="section" id="termination">
+      <div class="section-num">15 —</div>
+      <h2>Termination</h2>
+      <p>We may suspend or block access to our product service for anyone who seriously breaches these Terms, for example through automated or abusive use.</p>
+      <p>You may stop using the app at any time by uninstalling it. Uninstalling does not cancel a subscription; cancel in Google Play. Terms that by their nature should continue after termination remain in effect.</p>
+    </div>
+
+    <div class="section" id="changes">
+      <div class="section-num">16 —</div>
+      <h2>Changes to Terms</h2>
+      <p>We may update these Terms from time to time. We will update the "Last updated" date at the top, and for material changes we may show a notice in the app. If you keep using the app after a change, the updated Terms apply.</p>
+    </div>
+
+    <div class="section" id="governing">
+      <div class="section-num">17 —</div>
+      <h2>Governing Law</h2>
+      <p>These Terms are governed by the laws of Pakistan. Please raise any dispute with us first at <a href="mailto:support@vexelapps.com">support@vexelapps.com</a> so we can try to resolve it informally.</p>
+      <p>If it can't be resolved informally, it may be brought before the competent courts of Lahore, Pakistan, unless the law of your country gives you the right to bring it in your local courts.</p>
+      <div class="highlight-box">
+        🌍 Nothing in these Terms limits your rights as a consumer under the laws of your country, including EU/EEA and UK consumer and data protection laws.
+      </div>
+    </div>
+
+    <div class="section" id="contact">
+      <div class="section-num">18 —</div>
+      <h2>Contact Us</h2>
+      <p>Questions about these Terms, Pro, or anything in the app? Reach out:</p>
+      <p><strong>Zentrovaapps</strong><br/>Lahore, Punjab, Pakistan</p>
+      <a href="mailto:support@vexelapps.com" class="contact-block">✉ support@vexelapps.com</a>
+      <p style="margin-top:1rem;">We aim to reply within 48 hours.</p>
+    </div>
+
+  </main>
+</div>
+<footer>
+  <p>© 2026 Zentrovaapps. All rights reserved.</p>
+  <div>
+    <a href="subscription-policy.html">Subscription Policy</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-of-use.html">Terms of Use</a>
+    <a href="https://zentrovaapps.com">Home</a>
+  </div>
+</footer>
+</body>
+</html>
