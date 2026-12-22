@@ -271,7 +271,7 @@
   <div class="hero-tag">// Legal · Pure Scan</div>
   <h1>Privacy <em>Policy</em></h1>
   <p style="color:var(--muted);max-width:560px;font-size:0.95rem;">The codes you scan and create stay on your phone. Here is exactly what leaves it, when, and why.</p>
-  <div class="hero-meta">Last updated: December 2026 &nbsp;·&nbsp; Applies to the Pure Scan app for Android</div>
+  <div class="hero-meta">Last updated: December 22, 2026 &nbsp;·&nbsp; Applies to the Pure Scan app for Android</div>
 </div>
 <div class="layout">
   <aside class="toc">
@@ -280,6 +280,7 @@
     <a href="#information">Information We Collect</a>
     <a href="#codes">Scanning &amp; Creating Codes</a>
     <a href="#products">Product Checks &amp; AI</a>
+    <a href="#health">Health Profile (Pro)</a>
     <a href="#permissions">Device Permissions</a>
     <a href="#usage">How We Use Information</a>
     <a href="#advertising">Advertising (Google AdMob)</a>
@@ -306,10 +307,10 @@
       <ul>
         <li><strong>Scan</strong> QR codes and barcodes with your camera or from an image</li>
         <li><strong>Create</strong> QR codes and barcodes, and keep a history of what you scanned and created</li>
-        <li><strong>Check products</strong>: scan the barcode of a food or skin care product, or snap photos of its pack, to see its ingredients, a score, allergens, a halal indication and other details, and ask AI questions about it</li>
+        <li><strong>Check products</strong>: scan the barcode of a food, skin care or hair care product, or snap photos of its pack, to see its ingredients, a score, allergens, a halal indication and other details, and ask AI questions about it</li>
       </ul>
       <div class="highlight-box">
-        🔒 <strong>In short:</strong> the app has no accounts and never asks for your name, email or phone number. Scanning and creating codes happens on your device. Only the product features send data to our server: the product's barcode, pack photos you choose to send, and questions you ask the AI. We do not sell your data.
+        🔒 <strong>In short:</strong> the app has no accounts and never asks for your name, email or phone number. Scanning and creating codes happens on your device. Only the product features send data to our server: the product's barcode, pack photos you choose to send, questions you ask the AI and, if you fill it in, your health profile. We also count free checks per phone, using a code that is not your name or account. We do not sell your data.
       </div>
     </div>
 
@@ -320,24 +321,32 @@
       <ul>
         <li>Codes you scan and create, and your scan and create history</li>
         <li>Product results you have checked, and pack photos you take for "Snap a product"</li>
-        <li>Your settings, and the count of free product checks used today</li>
+        <li>Your Ask AI chats, so you can open them again</li>
+        <li>Your health profile and hair preferences, if you fill them in (parts of them are sent when they are used; see <a href="#health">Health Profile</a>)</li>
+        <li>Your settings, favorites, and the count of free product checks used today</li>
       </ul>
       <p><strong>Sent to our product service, only when you use a product feature:</strong></p>
       <ul>
         <li>The barcode number of the product you scan</li>
         <li>Photos of a product's pack, only when you take or choose them in "Snap a product"</li>
-        <li>Questions you type in Ask AI, with the product details shown on screen and your app language</li>
+        <li>Questions you type in Ask AI, with the conversation so far, a few of your recent questions from other chats, the product details shown on screen and your app language</li>
+        <li>Your health profile and hair preferences, only if you use Pro and have filled them in (see <a href="#health">Health Profile</a>)</li>
+        <li>What you type in product search</li>
         <li>For Pro features, the Google Play purchase token, so we can confirm your Pro plan with Google Play</li>
         <li>Star ratings you give products</li>
         <li>A random install ID that the app creates (it is not your advertising ID and not linked to your device, Google account or name), so each install has one rating per product. Our server keeps only a one-way code made from it</li>
+        <li>A phone code, used to count free product checks. It is a one-way code (SHA-256) made on your phone from the Android ID that Android gives this app. We receive only the code, and never use it for ads. It stays the same if you clear the app's data or reinstall the app, so the daily limit can't be reset that way</li>
+        <li>When you watch a rewarded ad for an extra check, a random one-time code for that ad. Google tells our server that the ad with this code was watched, so the extra check can be added</li>
         <li>A Google Play Integrity token, which lets Google confirm that a request comes from the genuine app installed from Google Play on a genuine device. We receive Google's yes or no answer, not information about you</li>
         <li>Your IP address, which every internet request carries; it is used for security and rate limiting and is not stored by us. To stop one network from flooding a product with ratings, we keep a one-way code made from it with a secret key that changes every day; the code can't be turned back into your IP address and is deleted within 2 days</li>
       </ul>
       <p><strong>Collected by Google services in the app:</strong></p>
       <ul>
-        <li>Advertising ID, device information, approximate location from IP address, and ad interactions, collected by Google AdMob for free users (see Section 07)</li>
-        <li>Purchase information, handled by Google Play (see Section 09)</li>
-        <li>App usage events (for example that a product was checked, a rating was given or a screen opened), app version, device model and operating system, and an app instance ID, collected by <strong>Google Analytics for Firebase</strong> so we can see how the app is used and fix problems. These events never include barcodes, product names, photos or anything you type. In the EEA, the UK and Switzerland this follows your answer in the consent form (Section 08); until you answer, Analytics stores and sends no identifiers</li>
+        <li>Advertising ID, device information, approximate location from IP address, and ad interactions, collected by Google AdMob for free users (see Section 08)</li>
+        <li>Purchase information, handled by Google Play (see Section 10)</li>
+        <li>App usage events (for example that a product was checked, a rating was given or a screen opened), app version, device model and operating system, and an app instance ID, collected by <strong>Google Analytics for Firebase</strong> so we can see how the app is used and fix problems. These events never include barcodes, product names, photos or anything you type. In the EEA, the UK and Switzerland this follows your answer in the consent form (Section 09); until you answer, Analytics stores and sends no identifiers</li>
+        <li>Crash reports, collected by <strong>Firebase Crashlytics</strong> when the app crashes, so we can find and fix the cause: what the app was doing in its code at that moment, the app version, device model, operating system and device state (such as free memory), the time, and a random installation ID. We don't add your scans, photos, chats or health profile to them</li>
+        <li>A Firebase installation ID, used by <strong>Firebase Remote Config</strong> to deliver app settings such as the number of free checks per day</li>
       </ul>
       <p><strong>We do NOT collect:</strong></p>
       <ul>
@@ -367,12 +376,13 @@
       <p>When you check a product, the app sends the data listed in Section 02 to our product service. Our service runs on <strong>Cloudflare Workers</strong> and uses these providers to answer:</p>
       <ul>
         <li><strong>Open Food Facts, Open Beauty Facts and Open Products Facts</strong>: public product databases, looked up by barcode</li>
-        <li><strong>Google Gemini API</strong>: Google's AI, which reads the product data, pack photos and your questions, and may search the web (Google Search) for missing details such as ingredients or the product image</li>
+        <li><strong>Google Gemini API</strong>: Google's AI, which reads the product data, pack photos, your questions and, if you filled it in, your health profile, and may search the web (Google Search) for missing details such as ingredients or the product image</li>
       </ul>
-      <p>Our service makes these requests itself, so the product databases and Google receive the barcode, photos or question from our server, not your device or IP address.</p>
+      <p>Our service makes these requests itself, so the product databases and Google receive the barcode, photos, question or profile text from our server, not your device, phone code or IP address.</p>
       <h3>What we keep</h3>
       <ul>
-        <li>Our server does <strong>not</strong> store your photos, your questions, the AI's answers to you, your purchase token or your IP address</li>
+        <li>Our server does <strong>not</strong> store your photos, your questions, the AI's answers in Ask AI, your health profile, your purchase token or your IP address</li>
+        <li>To count free checks, we store the phone code with the barcode and time of each product you check, and any extra checks from ads. These records are deleted within about 4 days</li>
         <li>Product results (name, brand, ingredients, score and the AI's summary) are saved in our shared product database, so the next person who scans the same product gets the answer faster, in their language. They describe the product only and are not linked to you</li>
         <li>When a product isn't in any public database, the details read from your pack photos may be added to the shared database, shown to others as "Community photos". The photos themselves are never stored</li>
         <li>For each product, how many times it was checked and its star ratings. Others see only the average and the number of ratings. Each rating is stored with the one-way code made from your install ID, so you can change your own rating</li>
@@ -381,12 +391,33 @@
       <h3>Product images</h3>
       <p>Product pictures are loaded straight from the product database or the brand's or a retailer's website. Like any website, those servers can see your IP address when the image loads.</p>
       <div class="highlight-box warning">
-        ⚠️ Photos and questions are processed by AI. Please don't include people, documents or personal details in pack photos, or personal health or identity information in your questions.
+        ⚠️ Photos and questions are processed by AI. Please don't include people, documents or personal details in pack photos, or anyone's identity details in your questions. Only share health information in a question or in your health profile if you are comfortable with AI processing it.
       </div>
     </div>
 
-    <div class="section" id="permissions">
+    <div class="section" id="health">
       <div class="section-num">05 —</div>
+      <h2>Health Profile (Pro)</h2>
+      <p>The health profile and hair preferences are <strong>optional</strong>. The app works without them, and they are used only while you have Pro. You can enter:</p>
+      <ul>
+        <li>Allergies, and choices such as halal, vegetarian, less sugar, low salt, pregnancy or avoiding fragrance</li>
+        <li>Your hair type and hair concerns</li>
+        <li>A short note about yourself ("About me")</li>
+      </ul>
+      <p>Some of this is <strong>health information</strong>, so here is exactly what happens to it:</p>
+      <ul>
+        <li><strong>It is saved on your phone.</strong> Allergy, diet and hair flags on a product are worked out on your phone</li>
+        <li><strong>When you ask the AI a question</strong>, your profile and hair preferences are sent with the question through our server to the Google Gemini API, so the answer can take them into account</li>
+        <li><strong>When you open a product</strong> and have written an "About me" note, the note is sent the same way, to check the product against it</li>
+        <li><strong>Our server does not store your profile or your note.</strong> The result of an "About me" check (a short text about the product, which may mention what your note was about) is kept in a temporary cache for up to 7 days so the same check isn't repeated. It is filed under a one-way code and is not linked to you, your phone or your purchase</li>
+        <li><strong>We never use it for ads</strong>, never send it to AdMob, Analytics or Crashlytics, and never sell it</li>
+      </ul>
+      <p><strong>You are in control:</strong> by filling in the profile while you use Pro, you choose to have it used this way. To stop, switch the choices off and clear the "About me" note in the app; nothing more is sent. Clearing the app's data or uninstalling the app removes it from your phone.</p>
+      <p>The app gives general information, not medical advice.</p>
+    </div>
+
+    <div class="section" id="permissions">
+      <div class="section-num">06 —</div>
       <h2>Device Permissions</h2>
       <ul>
         <li><strong>Camera</strong>: to scan codes and to take pack photos for "Snap a product"</li>
@@ -394,33 +425,34 @@
         <li><strong>Storage</strong> (Android 9 and older only): to save codes you create to your gallery</li>
         <li><strong>Vibration</strong>: for feedback when a code is scanned</li>
         <li><strong>Google Play Billing</strong>: to buy and restore Pro</li>
-        <li><strong>Advertising ID</strong>: used by Google AdMob, as described in Section 07</li>
+        <li><strong>Advertising ID</strong>: used by Google AdMob, as described in Section 08</li>
       </ul>
       <p>You can review and revoke permissions at any time in <strong>Settings → Apps → Pure Scan → Permissions</strong>. Some features won't work without the related permission.</p>
     </div>
 
     <div class="section" id="usage">
-      <div class="section-num">06 —</div>
+      <div class="section-num">07 —</div>
       <h2>How We Use Information</h2>
       <p>We use information only to:</p>
       <ul>
         <li>Provide the app's features: scanning, creating, history and product checks</li>
         <li>Find a product's ingredients, image and details, score it, and answer your questions about it</li>
         <li>Confirm your Pro plan and unlock Pro features</li>
-        <li>Count free product checks, and give an extra check when you choose to watch a rewarded ad</li>
+        <li>Take your health profile and hair preferences into account, if you filled them in</li>
+        <li>Count free product checks per phone, and give an extra check when you choose to watch a rewarded ad</li>
         <li>Protect our service from abuse, for example by limiting how many requests come from one IP address, and by checking with Google Play Integrity that requests come from the genuine app</li>
         <li>Show each product's community rating and how often it was checked</li>
-        <li>Understand how the app is used, to fix problems and improve it (Google Analytics for Firebase)</li>
+        <li>Understand how the app is used, to find and fix crashes, and to improve it (Google Analytics for Firebase and Firebase Crashlytics)</li>
         <li>Show ads to free users through Google AdMob</li>
         <li>Answer your support requests, and comply with legal obligations</li>
       </ul>
-      <p>We do not use your photos or questions to build a profile of you, and we do not sell them.</p>
+      <p>We do not use your photos, questions or health profile for advertising, and we do not sell them.</p>
     </div>
 
     <div class="section" id="advertising">
-      <div class="section-num">07 —</div>
+      <div class="section-num">08 —</div>
       <h2>Advertising (Google AdMob)</h2>
-      <p>Free users see ads from <strong>Google AdMob</strong>, operated by Google LLC: banner ads, full-screen ads when the app opens and occasionally between screens, and optional rewarded ads you can choose to watch for an extra product check or a custom-styled QR code. Pro users see no ads.</p>
+      <p>The only ads in the app are optional <strong>rewarded ads</strong> from <strong>Google AdMob</strong>, operated by Google LLC. Free users can choose to watch one for an extra product check or a custom-styled QR code. Pro users see no ads.</p>
       <p><strong>What AdMob collects:</strong></p>
       <ul>
         <li>Google Advertising ID (GAID), a resettable device identifier</li>
@@ -436,7 +468,7 @@
     </div>
 
     <div class="section" id="consent">
-      <div class="section-num">08 —</div>
+      <div class="section-num">09 —</div>
       <h2>Consent Management (EEA, UK &amp; Switzerland)</h2>
       <p>In the European Economic Area, the United Kingdom and Switzerland, the app uses <strong>Google's User Messaging Platform (UMP)</strong>, a Google-certified consent management platform, to ask for your consent before personalized ads are shown. You can:</p>
       <ul>
@@ -449,7 +481,7 @@
     </div>
 
     <div class="section" id="purchases">
-      <div class="section-num">09 —</div>
+      <div class="section-num">10 —</div>
       <h2>In-App Purchases &amp; Pro</h2>
       <p>Pro is an optional subscription sold through <strong>Google Play</strong>. Google Play handles payment, and we never see your card or billing details.</p>
       <ul>
@@ -461,24 +493,24 @@
     </div>
 
     <div class="section" id="sharing">
-      <div class="section-num">10 —</div>
+      <div class="section-num">11 —</div>
       <h2>Sharing &amp; Disclosure</h2>
       <p>We do not sell your personal data, and we do not rent or trade it.</p>
       <p>We share data only with these service providers, and only as needed to run the app:</p>
       <ul>
         <li><strong>Cloudflare</strong>: hosts our product service and protects it from abuse</li>
-        <li><strong>Google</strong>: the Gemini API (AI and web search), Google Play (purchases and Play Integrity), Google AdMob (ads) and Google Analytics for Firebase (app usage)</li>
+        <li><strong>Google</strong>: the Gemini API (AI and web search), Google Play (purchases and Play Integrity), Google AdMob (ads), Google Analytics for Firebase (app usage), Firebase Crashlytics (crash reports) and Firebase Remote Config (app settings)</li>
         <li><strong>Open Food Facts, Open Beauty Facts and Open Products Facts</strong>: receive barcodes and product searches from our server. Your photos are not added to these databases</li>
       </ul>
       <p>We may also disclose information if required by law or a court order, to protect the safety of our users or the public, or as part of a merger or acquisition, where this policy would continue to apply.</p>
-      <p>Under some U.S. state laws (such as California's CCPA/CPRA), letting ad partners use your advertising ID for personalized ads may count as "sharing." You can opt out by deleting your advertising ID (Section 07) or by rejecting personalized ads in <strong>Settings → Privacy choices</strong> where shown.</p>
+      <p>Under some U.S. state laws (such as California's CCPA/CPRA), letting ad partners use your advertising ID for personalized ads may count as "sharing." You can opt out by deleting your advertising ID (Section 08) or by rejecting personalized ads in <strong>Settings → Privacy choices</strong> where shown.</p>
     </div>
 
     <div class="section" id="security">
-      <div class="section-num">11 —</div>
+      <div class="section-num">12 —</div>
       <h2>Data Storage &amp; Security</h2>
       <ul>
-        <li>Your history, product results and pack photos are kept in the app's private storage, which other apps can't read</li>
+        <li>Your history, product results, pack photos, chats and health profile are kept in the app's private storage, which other apps can't read</li>
         <li>Everything the app sends to our service travels over an encrypted connection (HTTPS)</li>
         <li>Our AI keys stay on our server and are never included in the app</li>
         <li>Our service only accepts requests from the app, can check with Google Play Integrity that they come from the genuine app, and limits how many requests each IP address can make</li>
@@ -490,29 +522,31 @@
     </div>
 
     <div class="section" id="retention">
-      <div class="section-num">12 —</div>
+      <div class="section-num">13 —</div>
       <h2>Data Retention</h2>
       <ul>
-        <li><strong>On your device:</strong> history, product results, pack photos and settings stay until you delete them in the app, clear the app's data, or uninstall the app</li>
-        <li><strong>On our server:</strong> nothing that identifies you is stored. Shared product results, check counts and star ratings are kept while the service runs; a rating is replaced when you change it. The daily network code is deleted within 2 days</li>
+        <li><strong>On your device:</strong> history, product results, pack photos, chats, health profile and settings stay until you delete them in the app, clear the app's data, or uninstall the app</li>
+        <li><strong>On our server:</strong> we store no name, account or contact details. The records that count free checks (phone code, barcode, time and extra checks from ads) are deleted within about 4 days. Results of "About me" checks stay in a temporary cache for up to 7 days. Shared product results, check counts and star ratings are kept while the service runs; a rating is replaced when you change it. The daily network code is deleted within 2 days</li>
         <li><strong>Google Analytics for Firebase</strong> keeps usage events for the retention period set in our account (at most 14 months)</li>
+        <li><strong>Firebase Crashlytics</strong> keeps crash reports and their installation IDs for 90 days, then starts removing them</li>
         <li><strong>Google and Cloudflare</strong> keep data they process under their own retention policies; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a></li>
       </ul>
     </div>
 
     <div class="section" id="children">
-      <div class="section-num">13 —</div>
+      <div class="section-num">14 —</div>
       <h2>Children's Privacy</h2>
       <p>The app is intended for users aged <strong>13 and above</strong> and is not directed at children under 13. We do not knowingly collect personal information from children under 13 (or the age of digital consent in your region).</p>
       <p>If you believe a child under 13 has used the app and sent us information, contact us at <a href="mailto:support@zentrovaapps.com">support@zentrovaapps.com</a> and we will take prompt action.</p>
     </div>
 
     <div class="section" id="rights">
-      <div class="section-num">14 —</div>
+      <div class="section-num">15 —</div>
       <h2>Your Rights</h2>
       <p>You can:</p>
       <ul>
-        <li>Delete history items and product results in the app, or remove all app data by clearing its storage or uninstalling it</li>
+        <li>Change or empty your health profile and hair preferences at any time</li>
+        <li>Delete history items, product results and Ask AI chats in the app, or remove all app data by clearing its storage or uninstalling it</li>
         <li>Revoke the camera permission at any time in your device settings</li>
         <li>Change your ad consent in <strong>Settings → Privacy choices</strong>, and reset or delete your advertising ID</li>
         <li>Manage or cancel your Pro plan in your Google Play account</li>
@@ -522,24 +556,25 @@
     </div>
 
     <div class="section" id="deletion">
-      <div class="section-num">15 —</div>
+      <div class="section-num">16 —</div>
       <h2>Data Deletion</h2>
-      <p>The app has no account, and the data linked to you is on your device, so you control it:</p>
+      <p>The app has no account, and almost everything linked to you is on your device, so you control it:</p>
       <ul>
-        <li><strong>In the app:</strong> delete items from your history</li>
+        <li><strong>In the app:</strong> delete items from your history, delete your Ask AI chat history, and empty your health profile</li>
         <li><strong>Everything at once:</strong> <strong>Settings → Apps → Pure Scan → Storage → Clear data</strong>, or uninstall the app</li>
       </ul>
-      <p>Our server keeps no photos, questions or personal data. Your star ratings are stored only under a one-way code from your install ID, which we can't link to you; clearing the app's data gives the app a new install ID. For any other request, email <a href="mailto:support@zentrovaapps.com">support@zentrovaapps.com</a> with the subject <strong>"Data Deletion Request"</strong>. We reply within <strong>30 days</strong>.</p>
+      <p>Our server keeps no photos, questions or health profile. The records that count free checks are deleted automatically within about 4 days. Your star ratings are stored only under a one-way code from your install ID, which we can't link to you; clearing the app's data gives the app a new install ID. For any other request, email <a href="mailto:support@zentrovaapps.com">support@zentrovaapps.com</a> with the subject <strong>"Data Deletion Request"</strong>. We reply within <strong>30 days</strong>.</p>
       <p>Data Google holds as an independent controller (for example for ad personalization) can be managed at <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">myaccount.google.com/data-and-privacy</a>.</p>
     </div>
 
     <div class="section" id="thirdparty">
-      <div class="section-num">16 —</div>
+      <div class="section-num">17 —</div>
       <h2>Third-Party Services</h2>
       <ul>
         <li><strong>Google ML Kit</strong>: on-device code scanning (<a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">terms</a>)</li>
         <li><strong>Google Gemini API</strong>: AI product analysis and Ask AI (<a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">terms</a>)</li>
         <li><strong>Google Analytics for Firebase</strong>: app usage statistics (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacy and security</a>)</li>
+        <li><strong>Firebase Crashlytics &amp; Firebase Remote Config</strong>: crash reports and app settings (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacy and security</a>)</li>
         <li><strong>Google Play Integrity API</strong>: confirms requests come from the genuine app (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>)</li>
         <li><strong>Google AdMob &amp; User Messaging Platform</strong>: ads and ad consent (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>)</li>
         <li><strong>Google Play &amp; Google Play Billing</strong>: distribution and purchases</li>
@@ -549,21 +584,21 @@
     </div>
 
     <div class="section" id="changes">
-      <div class="section-num">17 —</div>
+      <div class="section-num">18 —</div>
       <h2>Policy Changes</h2>
       <p>We may update this policy when we add features or when the law changes. We will update the "Last updated" date at the top, and for significant changes we will show a notice in the app.</p>
       <p>If you keep using the app after a change, the updated policy applies.</p>
     </div>
 
     <div class="section" id="governing">
-      <div class="section-num">18 —</div>
+      <div class="section-num">19 —</div>
       <h2>Governing Law</h2>
       <p>This Privacy Policy is governed by the laws of Pakistan. Where the law of your country gives you more rights, including the GDPR for EEA/UK users and the CCPA/CPRA for California residents, we respect those rights.</p>
       <p>If we have not resolved a privacy concern to your satisfaction, you may contact your local data protection authority.</p>
     </div>
 
     <div class="section" id="contact">
-      <div class="section-num">19 —</div>
+      <div class="section-num">20 —</div>
       <h2>Contact Us</h2>
       <p>Have a question, concern or request about your privacy? We're here.</p>
       <p><strong>Zentrovaapps</strong><br/>Lahore, Punjab, Pakistan</p>
