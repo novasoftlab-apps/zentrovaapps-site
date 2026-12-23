@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to delete your Ova account and data, what is removed, and what is kept.">
+  <title>Delete your Ova account</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fffaf8;
+      --ink: #30172b;
+      --muted: #705d69;
+      --accent: #a11c47;
+      --line: #e4d4db;
+      --tint: #ffe0e3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, sans-serif;
+      overflow-wrap: break-word;
+    }
+    header, main, footer {
+      width: min(100% - 2.5rem, 45rem);
+      margin-inline: auto;
+    }
+    header {
+      padding-block: 1.6rem 1.1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .wordmark {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      font: italic 2.25rem/1 Georgia, serif;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 1.25rem;
+      row-gap: 0.25rem;
+      font-size: 0.9375rem;
+    }
+    nav a { padding-block: 0.375rem; }
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+    [aria-current="page"] {
+      font-weight: 700;
+      text-decoration-thickness: 2px;
+    }
+    main { padding-block: 1.75rem 2.5rem; }
+    h1 {
+      margin: 0;
+      font: 400 clamp(2.25rem, 8vw, 3.5rem)/1.08 Georgia, serif;
+    }
+    h2 {
+      margin: 2rem 0 0.5rem;
+      font-size: 1.15rem;
+      line-height: 1.35;
+    }
+    p, ul, ol { margin: 0.75rem 0; }
+    li + li { margin-top: 0.45rem; }
+    .date, footer { color: var(--muted); font-size: 0.875rem; }
+    .summary {
+      margin-top: 1.25rem;
+      padding: 1rem 1.125rem;
+      border-radius: 1rem;
+      background: var(--tint);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-block: 1rem 1.5rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --paper: #261422;
+        --ink: #fff4f3;
+        --muted: #e3cad7;
+        --accent: #ffacb9;
+        --line: #67465e;
+        --tint: #48263e;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="wordmark">Ova</p>
+    <nav aria-label="Legal pages">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="subscription-policy.html">Subscription Policy</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Delete your Ova account</h1>
+    <p class="date">Last updated <time datetime="2026-12-23">December 23, 2026</time></p>
+    <p class="summary">You can delete your account for Ova, the Android period and cycle tracker, in the app or by email. Your cycle records are stored on your device, not in your account, so you erase them separately.</p>
+
+    <section aria-labelledby="in-app">
+      <h2 id="in-app">Delete your account in the app</h2>
+      <ol>
+        <li>Open Ova and go to <strong>Profile &gt; Account</strong>.</li>
+        <li>Tap <strong>Delete account</strong>.</li>
+        <li>Enter your password if you sign in with email, then tap <strong>Delete account</strong> again.</li>
+        <li>If you sign in with Google, choose the same Google account to confirm it is you.</li>
+      </ol>
+      <p>Your account is deleted as soon as you confirm. This cannot be undone.</p>
+    </section>
+
+    <section aria-labelledby="by-email">
+      <h2 id="by-email">Delete your account without the app</h2>
+      <p>Email <a href="mailto:support@zentrovaapps.com?subject=Delete%20my%20Ova%20account">support@zentrovaapps.com</a> from the address you signed up with and ask for your Ova account to be deleted. Please leave health details out of your message.</p>
+    </section>
+
+    <section aria-labelledby="records">
+      <h2 id="records">Erase your records</h2>
+      <p>To erase your journal, open <strong>Profile &gt; Privacy &amp; data &gt; Delete my data</strong>. You can do this without deleting your account. Uninstalling Ova also removes the journal from your device.</p>
+    </section>
+
+    <section aria-labelledby="removed">
+      <h2 id="removed">What is deleted</h2>
+      <ul>
+        <li><strong>With your account:</strong> your email address, your password or Google sign-in link, your name and profile picture link if Google shared them, and your account identifier. These are removed from Firebase Authentication.</li>
+        <li><strong>With Delete my data:</strong> the period dates, symptoms, notes, and other journal records stored in Ova on your device.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="kept">
+      <h2 id="kept">What is kept</h2>
+      <ul>
+        <li><strong>Backup copies.</strong> Google may keep backup copies of sign-in details for a limited time before they are erased.</li>
+        <li><strong>Usage statistics.</strong> Counts of general screens opened are not linked to your account and are not removed with it. Turn them off in <strong>Profile &gt; Privacy &amp; data &gt; Usage statistics</strong>, which also resets the app instance identifier.</li>
+        <li><strong>Purchases.</strong> Google Play keeps its own billing records. Deleting your account does not cancel a subscription. <a href="https://play.google.com/store/account/subscriptions">Manage subscriptions in Google Play</a></li>
+        <li><strong>Files you saved or shared.</strong> Delete exports, backups, and shared copies where you saved or sent them.</li>
+        <li><strong>Support emails.</strong> Messages you send are kept as needed to handle your request or meet legal obligations.</li>
+      </ul>
+      <p>The <a href="privacy-policy.html">Privacy Policy</a> explains how Ova handles your information.</p>
+    </section>
+  </main>
+  <footer>Ova for Android</footer>
+</body>
+</html>
