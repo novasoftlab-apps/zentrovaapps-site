@@ -3,629 +3,167 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zentrovaapps — Universal TV Remote Apps for Android</title>
-<meta name="description" content="Zentrovaapps (SMC-Private) Limited builds fast, private, universal smart-TV remote applications for Android. SECP-registered software company.">
-<meta name="theme-color" content="#070912">
+<title>Zentrovaapps: Android apps for your cycle, baby, home and shopping</title>
+<meta name="description" content="Android apps by Zentrovaapps: Ova Period Tracker, Baby Tracker Newborn Feeding, SnapRoom AI Interior Design and Pure Scan Product Scanner.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://zentrovaapps.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Zentrovaapps — Universal TV Remote Apps">
-<meta property="og:description" content="Turn your phone into a remote for every screen in your home. Built by Zentrovaapps (SMC-Private) Limited.">
+<meta property="og:title" content="Zentrovaapps">
+<meta property="og:description" content="Android apps by Zentrovaapps: Ova Period Tracker, Baby Tracker Newborn Feeding, SnapRoom AI Interior Design and Pure Scan Product Scanner.">
 <meta property="og:url" content="https://zentrovaapps.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-/* ZENTROVAAPPS (SMC-PRIVATE) LIMITED — shared stylesheet
-   Used by index.html, privacy-policy.html, terms-and-conditions.html, subscription-policy.html */
-
-:root{
-  --bg:#070912;
-  --surface:rgba(255,255,255,.035);
-  --surface-2:rgba(255,255,255,.055);
-  --line:rgba(255,255,255,.09);
-  --line-2:rgba(255,255,255,.16);
-  --ink:#f2f4fb;
-  --ink-2:#b9c0d8;
-  --ink-3:#7f89a8;
-  --brand:#7c5cff;
-  --brand-2:#22d3ee;
-  --ok:#34d399;
-  --warn:#fbbf24;
-  --radius:18px;
-  --radius-sm:12px;
-  --maxw:1160px;
-  --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-}
-
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font-family:var(--font);
-  font-size:16px;
-  line-height:1.65;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-img,svg{max-width:100%;display:block}
-a{color:inherit}
-
-/* ---------- ambient background ---------- */
-.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.aurora span{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
-.aurora span:nth-child(1){width:620px;height:620px;top:-220px;left:-160px;background:radial-gradient(circle,#7c5cff,transparent 68%)}
-.aurora span:nth-child(2){width:520px;height:520px;top:-120px;right:-140px;background:radial-gradient(circle,#22d3ee,transparent 68%);opacity:.34}
-.aurora span:nth-child(3){width:560px;height:560px;top:900px;left:44%;background:radial-gradient(circle,#f472b6,transparent 70%);opacity:.2}
-.grid-lines{
-  position:fixed;inset:0;z-index:0;pointer-events:none;
-  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),
-                   linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
-  background-size:64px 64px;
-  mask-image:radial-gradient(ellipse 80% 55% at 50% 0%,#000 30%,transparent 78%);
-  -webkit-mask-image:radial-gradient(ellipse 80% 55% at 50% 0%,#000 30%,transparent 78%);
-}
-.page{position:relative;z-index:1}
-
-/* ---------- layout ---------- */
-.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:24px}
-.section{padding:96px 0}
-.section-head{max-width:660px;margin-bottom:48px}
-.section-head.center{margin-inline:auto;text-align:center}
-
-/* ---------- type ---------- */
-h1,h2,h3,h4{line-height:1.18;margin:0;letter-spacing:-.022em;font-weight:700}
-h1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-.035em}
-h2{font-size:clamp(1.9rem,3.6vw,2.75rem)}
-h3{font-size:1.16rem}
-p{margin:0 0 1rem}
-.lead{font-size:1.09rem;color:var(--ink-2)}
-.muted{color:var(--ink-3)}
-.grad{
-  background:linear-gradient(100deg,#a78bfa 0%,#22d3ee 48%,#f472b6 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--brand-2);margin-bottom:16px;
-}
-.eyebrow::before{content:"";width:22px;height:1px;background:var(--brand-2);opacity:.7}
-
-/* ---------- header ---------- */
-.site-header{
-  position:sticky;top:0;z-index:50;
-  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
-  background:rgba(7,9,18,.72);
-  border-bottom:1px solid var(--line);
-}
-.nav{display:flex;align-items:center;gap:20px;height:68px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:-.02em;font-size:1.03rem}
-.brand-mark{
-  width:34px;height:34px;border-radius:10px;flex:none;
-  background:linear-gradient(135deg,var(--brand),var(--brand-2));
-  display:grid;place-items:center;color:#fff;font-weight:800;font-size:.92rem;
-  box-shadow:0 6px 20px rgba(124,92,255,.4);
-}
-.nav-links{display:flex;gap:6px;margin-left:auto;align-items:center}
-.nav-links a{
-  text-decoration:none;color:var(--ink-2);font-size:.9rem;font-weight:500;
-  padding:8px 13px;border-radius:9px;transition:.18s;
-}
-.nav-links a:hover{color:var(--ink);background:var(--surface-2)}
-.nav-links a.active{color:var(--ink);background:var(--surface-2)}
-
-/* ---------- buttons ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  padding:13px 24px;border-radius:12px;text-decoration:none;
-  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
-  white-space:nowrap;
-  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
-}
-.btn-primary{
-  background:linear-gradient(135deg,var(--brand),#5b8cff 55%,var(--brand-2));
-  color:#fff;box-shadow:0 10px 30px -8px rgba(124,92,255,.65);
-}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -10px rgba(124,92,255,.8)}
-.btn-ghost{background:var(--surface);border-color:var(--line-2);color:var(--ink)}
-.btn-ghost:hover{background:var(--surface-2);transform:translateY(-2px)}
-
-/* ---------- hero ---------- */
-.hero{padding:104px 0 88px;position:relative}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
-.pill{
-  display:inline-flex;align-items:center;gap:9px;
-  padding:7px 15px 7px 9px;border-radius:999px;
-  background:var(--surface);border:1px solid var(--line-2);
-  font-size:.8rem;color:var(--ink-2);margin-bottom:26px;
-}
-.pill b{color:var(--ink);font-weight:600}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(52,211,153,.16)}
-.hero p.lead{max-width:520px;margin-top:22px;font-size:1.13rem}
-.hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
-.hero-note{margin-top:20px;font-size:.85rem;color:var(--ink-3)}
-
-.stats{display:flex;flex-wrap:wrap;gap:38px;margin-top:52px;padding-top:34px;border-top:1px solid var(--line)}
-.stat b{display:block;font-size:1.75rem;font-weight:700;letter-spacing:-.03em}
-.stat span{font-size:.82rem;color:var(--ink-3)}
-
-/* phone mock */
-.phone-stage{position:relative;display:grid;place-items:center}
-.phone{
-  width:270px;border-radius:36px;padding:11px;
-  background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.03));
-  border:1px solid var(--line-2);
-  box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 60px -20px rgba(124,92,255,.4);
-}
-.phone-screen{
-  border-radius:27px;background:linear-gradient(175deg,#111527,#080a14);
-  padding:22px 18px 26px;overflow:hidden;
-}
-.ps-top{display:flex;justify-content:space-between;align-items:center;font-size:.68rem;color:var(--ink-3);margin-bottom:20px}
-.ps-tv{
-  border-radius:12px;border:1px solid var(--line);background:var(--surface);
-  padding:12px 14px;display:flex;align-items:center;gap:10px;margin-bottom:22px;
-}
-.ps-tv .dot{flex:none}
-.ps-tv div{font-size:.76rem;line-height:1.35}
-.ps-tv small{display:block;color:var(--ink-3);font-size:.66rem}
-.dpad{
-  width:170px;height:170px;margin:0 auto 22px;border-radius:50%;
-  background:conic-gradient(from 45deg,rgba(124,92,255,.22),rgba(34,211,238,.16),rgba(244,114,182,.18),rgba(124,92,255,.22));
-  border:1px solid var(--line-2);display:grid;place-items:center;position:relative;
-}
-.dpad::before{content:"";position:absolute;inset:14px;border-radius:50%;background:#0b0f1e;border:1px solid var(--line)}
-.dpad b{
-  position:relative;width:62px;height:62px;border-radius:50%;
-  background:linear-gradient(135deg,var(--brand),var(--brand-2));
-  display:grid;place-items:center;font-size:.7rem;color:#fff;font-weight:700;
-  box-shadow:0 8px 24px -6px rgba(124,92,255,.8);
-}
-.ps-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
-.ps-keys i{
-  height:38px;border-radius:10px;background:var(--surface);border:1px solid var(--line);
-  display:grid;place-items:center;font-style:normal;font-size:.7rem;color:var(--ink-2);
-}
-.float-card{
-  position:absolute;padding:11px 15px;border-radius:13px;
-  background:rgba(12,16,32,.92);border:1px solid var(--line-2);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  font-size:.76rem;display:flex;align-items:center;gap:9px;
-  box-shadow:0 18px 40px -14px rgba(0,0,0,.85);
-}
-.float-card.a{top:12%;left:-6%}
-.float-card.b{bottom:14%;right:-8%}
-
-/* ---------- cards ---------- */
-.cards{display:grid;gap:20px}
-.cols-3{grid-template-columns:repeat(3,1fr)}
-.card{
-  padding:26px;border-radius:var(--radius);
-  background:var(--surface);border:1px solid var(--line);
-  transition:.22s ease;
-}
-.card:hover{border-color:var(--line-2);background:var(--surface-2);transform:translateY(-3px)}
-.card p{color:var(--ink-2);font-size:.93rem;margin:9px 0 0}
-.card-ico{
-  width:42px;height:42px;border-radius:11px;margin-bottom:16px;
-  display:grid;place-items:center;
-  background:linear-gradient(135deg,rgba(124,92,255,.28),rgba(34,211,238,.2));
-  border:1px solid var(--line-2);
-}
-.card-ico svg{width:20px;height:20px;stroke:#c7b8ff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-
-/* app tiles */
-.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.app-tile{
-  display:flex;align-items:center;gap:15px;padding:20px;
-  border-radius:var(--radius-sm);background:var(--surface);
-  border:1px solid var(--line);text-decoration:none;transition:.22s;
-}
-a.app-tile:hover{background:var(--surface-2);border-color:var(--line-2);transform:translateY(-3px)}
-.app-logo{
-  width:46px;height:46px;flex:none;border-radius:13px;display:grid;place-items:center;
-  font-weight:800;font-size:.9rem;color:#fff;letter-spacing:-.02em;
-}
-.app-tile b{display:block;font-size:.96rem;font-weight:600}
-.app-tile span{font-size:.79rem;color:var(--ink-3)}
-
-/* legal link cards */
-.legal-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.legal-card{
-  display:block;padding:26px;border-radius:var(--radius);text-decoration:none;
-  background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
-  border:1px solid var(--line);transition:.22s;
-}
-.legal-card:hover{border-color:var(--brand);transform:translateY(-3px)}
-.legal-card b{display:block;font-size:1.05rem;margin-bottom:7px}
-.legal-card p{font-size:.88rem;color:var(--ink-2);margin:0}
-.legal-card em{
-  display:inline-block;margin-top:14px;font-style:normal;font-size:.83rem;
-  color:var(--brand-2);font-weight:600;
-}
-
-/* ---------- company strip ---------- */
-.company{
-  border-radius:22px;padding:40px;
-  background:linear-gradient(150deg,rgba(124,92,255,.14),rgba(34,211,238,.07) 60%,transparent);
-  border:1px solid var(--line-2);
-}
-
-/* ---------- cta band ---------- */
-.cta-band{
-  border-radius:24px;padding:56px 40px;text-align:center;
-  background:linear-gradient(135deg,rgba(124,92,255,.2),rgba(34,211,238,.12));
-  border:1px solid var(--line-2);
-}
-.cta-band p{max-width:520px;margin:14px auto 28px;color:var(--ink-2)}
-
-/* ---------- footer ---------- */
-.site-footer{border-top:1px solid var(--line);padding:56px 0 34px;margin-top:40px}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
-.foot-grid h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3);margin-bottom:14px}
-.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
-.foot-grid a{color:var(--ink-2);text-decoration:none;font-size:.9rem}
-.foot-grid a:hover{color:var(--ink)}
-.foot-about p{font-size:.88rem;color:var(--ink-3);max-width:300px;margin-top:14px}
-.foot-bottom{
-  margin-top:44px;padding-top:22px;border-top:1px solid var(--line);
-  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
-  font-size:.83rem;color:var(--ink-3);
-}
-
-/* ================= LEGAL PAGES ================= */
-.legal-hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
-.legal-hero h1{font-size:clamp(2rem,4.6vw,3.1rem)}
-.legal-hero .lead{margin-top:16px;max-width:720px}
-.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.chip{
-  display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;
-  background:var(--surface);border:1px solid var(--line);font-size:.8rem;color:var(--ink-2);
-}
-.chip b{color:var(--ink);font-weight:600}
-
-.legal-layout{display:grid;grid-template-columns:250px 1fr;gap:56px;padding:52px 0 90px;align-items:start}
-.toc{position:sticky;top:92px}
-.toc h4{font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3);margin-bottom:14px}
-.toc ol{list-style:none;counter-reset:t;padding:0;margin:0;display:grid;gap:2px}
-.toc li{counter-increment:t}
-.toc a{
-  display:block;text-decoration:none;color:var(--ink-3);font-size:.855rem;
-  padding:7px 11px;border-radius:8px;border-left:2px solid transparent;transition:.18s;
-}
-.toc a::before{content:counter(t) ". ";color:var(--ink-3);opacity:.6}
-.toc a:hover{color:var(--ink);background:var(--surface)}
-
-.legal-body{max-width:790px;min-width:0}
-.legal-body h2{
-  font-size:1.42rem;margin:52px 0 14px;padding-top:14px;scroll-margin-top:96px;
-  letter-spacing:-.02em;
-}
-.legal-body h2:first-of-type{margin-top:0}
-.legal-body h3{font-size:1.03rem;margin:28px 0 10px;color:#dfe4f5}
-.legal-body p,.legal-body li{color:var(--ink-2);font-size:.96rem}
-.legal-body ul,.legal-body ol{padding-left:22px;margin:0 0 1rem}
-.legal-body li{margin-bottom:8px}
-.legal-body strong{color:var(--ink);font-weight:600}
-.legal-body a{color:var(--brand-2);text-decoration:none;border-bottom:1px solid rgba(34,211,238,.35)}
-.legal-body a:hover{border-bottom-color:var(--brand-2)}
-.legal-body hr{border:0;border-top:1px solid var(--line);margin:44px 0}
-
-.note{
-  border-radius:var(--radius-sm);padding:18px 20px;margin:22px 0;
-  background:rgba(124,92,255,.09);border:1px solid rgba(124,92,255,.3);
-  border-left:3px solid var(--brand);
-}
-.note.warn{background:rgba(251,191,36,.08);border-color:rgba(251,191,36,.32);border-left-color:var(--warn)}
-.note.ok{background:rgba(52,211,153,.08);border-color:rgba(52,211,153,.3);border-left-color:var(--ok)}
-.note p:last-child{margin-bottom:0}
-.note b{color:var(--ink)}
-
-.table-wrap{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:var(--radius-sm)}
-table{border-collapse:collapse;width:100%;min-width:540px;font-size:.9rem}
-th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--surface-2);font-weight:600;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
-td{color:var(--ink-2)}
-tr:last-child td{border-bottom:0}
-
-.contact-box{
-  border-radius:var(--radius);padding:26px;margin-top:26px;
-  background:var(--surface);border:1px solid var(--line);
-}
-.contact-box b{display:block;margin-bottom:6px}
-.contact-box p{margin:0 0 4px;font-size:.93rem}
-
-/* ---------- responsive ---------- */
-@media (max-width:1040px){
-  .nav-links .btn{display:none}
-}
-@media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr;gap:52px}
-  .phone-stage{order:-1}
-  .float-card.a{left:2%}
-  .float-card.b{right:2%}
-  .legal-layout{grid-template-columns:1fr;gap:32px}
-  .toc{position:static;padding-bottom:22px;border-bottom:1px solid var(--line)}
-  .toc ol{grid-template-columns:1fr 1fr;display:grid}
-  .cols-3,.apps,.legal-cards{grid-template-columns:repeat(2,1fr)}
-  .foot-grid{grid-template-columns:1fr 1fr;gap:32px}
-}
-@media (max-width:620px){
-  .section{padding:68px 0}
-  .nav-links{display:none}
-  .cols-3,.apps,.legal-cards,.toc ol{grid-template-columns:1fr}
-  .foot-grid{grid-template-columns:1fr}
-  .float-card{display:none}
-  .company,.cta-band{padding:30px 22px}
-  .stats{gap:26px}
-}
-
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<div class="aurora"><span></span><span></span><span></span></div>
-<div class="grid-lines"></div>
-
-<div class="page">
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="index.html">
-        <span class="brand-mark">Z</span>
-        <span>Zentrova<span class="grad">apps</span></span>
-      </a>
-      <nav class="nav-links">
-        <a href="#apps">Devices</a>
-        <a href="#features">Features</a>
-        <a href="#company">Company</a>
-        <a href="#legal">Legal</a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">Z</span>Zentrovaapps</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#apps">Apps</a>
+        <a href="#legal">Policies</a>
         <a href="#support">Support</a>
-        <a class="btn btn-primary" style="padding:9px 18px;font-size:.875rem" href="#apps">Get the apps</a>
       </nav>
     </div>
   </header>
 
-  <!-- ================= HERO ================= -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="pill"><span class="dot"></span> <b>SECP-registered</b> &nbsp;·&nbsp; Incorporation No. 0344416</span>
-        <h1>One phone.<br><span class="grad">Every screen</span><br>in your home.</h1>
-        <p class="lead">
-          Zentrovaapps builds fast, lightweight universal remote apps for Android — pairing over
-          your own Wi-Fi network, with no account to create and no personal data to hand over.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#apps">
-            See supported devices
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="#legal">Legal &amp; policies</a>
-        </div>
-        <p class="hero-note">Works on any Android phone or tablet · No login · No cloud account required</p>
-
-        <div class="stats">
-          <div class="stat"><b class="grad">6+</b><span>Remote apps published</span></div>
-          <div class="stat"><b class="grad">0</b><span>Accounts to create</span></div>
-          <div class="stat"><b class="grad">100%</b><span>Local Wi-Fi control</span></div>
-          <div class="stat"><b class="grad">2026</b><span>Incorporated in Pakistan</span></div>
-        </div>
-      </div>
-
-      <div class="phone-stage">
-        <div class="float-card a"><span class="dot"></span> Living Room TV connected</div>
-        <div class="float-card b">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-          No data leaves your Wi-Fi
-        </div>
-        <div class="phone">
-          <div class="phone-screen">
-            <div class="ps-top"><span>9:41</span><span>Remote</span></div>
-            <div class="ps-tv">
-              <span class="dot"></span>
-              <div><b>Living Room TV</b><small>111.122.1.44 · Connected</small></div>
-            </div>
-            <div class="dpad"><b>OK</b></div>
-            <div class="ps-keys">
-              <i>◀ Back</i><i>⌂ Home</i><i>☰ Menu</i>
-              <i>VOL +</i><i>MUTE</i><i>VOL −</i>
-              <i>◀◀</i><i>▶</i><i>▶▶</i>
-            </div>
-          </div>
-        </div>
-      </div>
+  <main id="main">
+    <div class="wrap intro">
+      <h1>Apps for your cycle, your baby, your home and your shopping</h1>
+      <p>Zentrovaapps makes Android apps that each do one everyday job well. Pick one to see how it works.</p>
     </div>
-  </section>
 
-  <!-- ================= APPS ================= -->
-  <section class="section" id="apps">
+    <div id="apps">
+      <ul class="strip">
+        <li class="ova"><a href="#ova"><span>Ova Period Tracker</span><img src="assets/ova-calendar.webp" width="810" height="1080" alt=""></a></li>
+        <li class="baby"><a href="#baby"><span>Baby Tracker Newborn Feeding</span><img src="assets/baby-feeding.webp" width="810" height="1080" alt=""></a></li>
+        <li class="snaproom"><a href="#snaproom"><span>SnapRoom AI Interior Design</span><img src="assets/snaproom-redesign.webp" width="810" height="1080" alt=""></a></li>
+        <li class="purescan"><a href="#purescan"><span>Pure Scan Product Scanner</span><img src="assets/purescan-score.webp" width="810" height="1080" alt=""></a></li>
+      </ul>
+    </div>
+
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">What we support</span>
-        <h2>A remote for every screen you own</h2>
-        <p class="lead">Each of our remotes speaks its target platform's own native control protocol over your local network — no IR blaster, no extra hardware, no middleman server.</p>
-      </div>
+      <section class="app ova" id="ova" aria-labelledby="ova-name">
+        <div>
+          <img class="app-icon" src="assets/icon-ova.webp" width="72" height="72" alt="" loading="lazy">
+          <h2 id="ova-name">Ova Period Tracker</h2>
+          <p class="app-lead">Know when your next period is likely, and see how your cycle changes from month to month.</p>
+          <ul>
+            <li>A calendar with logged, current and estimated days</li>
+            <li>Quick logging for flow, mood, pain, sleep and notes</li>
+            <li>Estimates for your fertile window and ovulation</li>
+            <li>Home screen widgets for logging without opening the app</li>
+          </ul>
+          <p class="app-note">Ova gives estimates for personal tracking. It is not medical advice or contraception.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=id.ova.periodtravker" aria-label="Get Ova Period Tracker on Google Play">Get it on Google Play</a>
+        </div>
+        <div class="shots">
+          <img src="assets/ova-log.webp" width="810" height="1080" alt="Ova logging screen with period, mood and symptom buttons" loading="lazy">
+          <img src="assets/ova-widgets.webp" width="810" height="1080" alt="Ova home screen widgets showing the next period estimate and quick log buttons" loading="lazy">
+        </div>
+      </section>
 
-      <div class="apps">
-        <div class="app-tile">
-          <span class="app-logo" style="background:linear-gradient(135deg,#6b46c1,#9f7aea)">TV</span>
-          <span><b>Smart TVs</b><span>Network-connected television sets</span></span>
+      <section class="app baby" id="baby" aria-labelledby="baby-name">
+        <div>
+          <img class="app-icon" src="assets/icon-baby.webp" width="72" height="72" alt="" loading="lazy">
+          <h2 id="baby-name">Baby Tracker Newborn Feeding</h2>
+          <p class="app-lead">Log a feed, nap or diaper in seconds, and see when the last one was, even at 3 a.m.</p>
+          <ul>
+            <li>Breastfeeding timer for each side, plus bottle, solids and pumping logs</li>
+            <li>Sleep timer for naps and nights</li>
+            <li>Growth charts, health records and milestones</li>
+            <li>Care team sharing for partners, grandparents and nannies, with Premium</li>
+          </ul>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.zentrovaapps.babytracker" aria-label="Get Baby Tracker Newborn Feeding on Google Play">Get it on Google Play</a>
         </div>
-        <div class="app-tile">
-          <span class="app-logo" style="background:linear-gradient(135deg,#0f766e,#22d3ee)">ST</span>
-          <span><b>Streaming sticks</b><span>Plug-in HDMI streaming devices</span></span>
+        <div class="shots">
+          <img src="assets/baby-sleep.webp" width="810" height="1080" alt="Baby Tracker sleep timer with night sleep and nap totals" loading="lazy">
+          <img src="assets/baby-care-team.webp" width="810" height="1080" alt="Baby Tracker care team screen with a different permission level for each caregiver" loading="lazy">
         </div>
-        <div class="app-tile">
-          <span class="app-logo" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6)">SB</span>
-          <span><b>Set-top boxes</b><span>Cable, satellite and IPTV receivers</span></span>
-        </div>
-        <div class="app-tile">
-          <span class="app-logo" style="background:linear-gradient(135deg,#9d174d,#f472b6)">MP</span>
-          <span><b>Media players</b><span>Living-room streaming players</span></span>
-        </div>
-        <div class="app-tile">
-          <span class="app-logo" style="background:linear-gradient(135deg,#334155,#94a3b8)">PJ</span>
-          <span><b>Smart projectors</b><span>Connected projectors and displays</span></span>
-        </div>
-        <div class="app-tile">
-          <span class="app-logo" style="background:linear-gradient(135deg,#065f46,#34d399)">AV</span>
-          <span><b>Networked A/V devices</b><span>Other Wi-Fi controllable home hardware</span></span>
-        </div>
-      </div>
+      </section>
 
-      <div class="note warn" style="margin-top:28px">
-        <p><b>Trademark notice.</b> Zentrovaapps is an independent software developer. We are not affiliated with, endorsed by, sponsored by, certified by or associated with any device manufacturer or platform operator. All product names, trademarks, logos and brand names are the property of their respective owners and are used, where referenced, solely to describe device compatibility.</p>
-      </div>
-      <p class="muted" style="margin-top:18px;font-size:.88rem">Support depends on the device exposing a compatible network control interface. Availability varies by model, region and firmware version.</p>
+      <section class="app snaproom" id="snaproom" aria-labelledby="snaproom-name">
+        <div>
+          <img class="app-icon" src="assets/icon-snaproom.webp" width="72" height="72" alt="" loading="lazy">
+          <h2 id="snaproom-name">SnapRoom AI Interior Design</h2>
+          <p class="app-lead">Take a photo of a room, pick a style, and compare your space before and after.</p>
+          <ul>
+            <li>Restyle a room while the walls and windows stay where they are</li>
+            <li>Try paint colors, floors and furniture before you buy</li>
+            <li>Remove clutter or swap a single object</li>
+            <li>Plan a new look for your house front or garden</li>
+          </ul>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=id.snap.interiordesign" aria-label="Get SnapRoom AI Interior Design on Google Play">Get it on Google Play</a>
+        </div>
+        <div class="shots">
+          <img src="assets/snaproom-paint.webp" width="810" height="1080" alt="A living room before and after its wall is painted sage green in SnapRoom" loading="lazy">
+          <img src="assets/snaproom-exterior.webp" width="810" height="1080" alt="A house front and a garden shown before and after a SnapRoom redesign" loading="lazy">
+        </div>
+      </section>
+
+      <section class="app purescan" id="purescan" aria-labelledby="purescan-name">
+        <div>
+          <img class="app-icon" src="assets/icon-purescan.webp" width="72" height="72" alt="" loading="lazy">
+          <h2 id="purescan-name">Pure Scan Product Scanner</h2>
+          <p class="app-lead">Scan food or cosmetics in the shop and read what the ingredients mean before you buy.</p>
+          <ul>
+            <li>Scan a barcode, or photograph the product and its label</li>
+            <li>A score out of 100, with the reasons behind it</li>
+            <li>Plain explanations of additives and flagged allergens</li>
+            <li>Side-by-side comparison of two products</li>
+          </ul>
+          <p class="app-note">Scores are for information only. Always check the label if you have an allergy.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.novasoflab.qrbarcodescanner" aria-label="Get Pure Scan Product Scanner on Google Play">Get it on Google Play</a>
+        </div>
+        <div class="shots">
+          <img src="assets/purescan-additive.webp" width="810" height="1080" alt="Pure Scan explaining the additive E471 in plain language" loading="lazy">
+          <img src="assets/purescan-compare.webp" width="810" height="1080" alt="Pure Scan comparing two snack bars that score 72 and 86" loading="lazy">
+        </div>
+      </section>
     </div>
-  </section>
 
-  <!-- ================= FEATURES ================= -->
-  <section class="section" id="features" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head center">
-        <span class="eyebrow">Why our apps</span>
-        <h2>Built small, fast and private</h2>
-      </div>
-
-      <div class="cards cols-3">
-        <div class="card">
-          <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg></div>
-          <h3>Automatic discovery</h3>
-          <p>Devices on the same Wi-Fi are found in seconds using standard discovery protocols. Tap once to pair.</p>
+    <section class="policies" id="legal" aria-labelledby="legal-title">
+      <div class="wrap">
+        <h2 id="legal-title">Policies for each app</h2>
+        <p>Read what an app collects, the terms you agree to, and how its purchases are billed and cancelled.</p>
+        <div class="policy-row">
+          <h3>Ova Period Tracker</h3>
+          <div class="policy-links"><a href="periodtracker/privacy-policy.html" aria-label="Ova Period Tracker: Privacy">Privacy</a><a href="periodtracker/terms-of-use.html" aria-label="Ova Period Tracker: Terms">Terms</a><a href="periodtracker/subscription-policy.html" aria-label="Ova Period Tracker: Subscriptions">Subscriptions</a><a href="periodtracker/delete-account.html" aria-label="Ova Period Tracker: Delete account">Delete account</a></div>
         </div>
-        <div class="card">
-          <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>Local-only control</h3>
-          <p>Commands travel from your phone straight to your TV across your own network. We operate no remote-control servers.</p>
+        <div class="policy-row">
+          <h3>Baby Tracker Newborn Feeding</h3>
+          <div class="policy-links"><a href="baby/privacy-policy.html" aria-label="Baby Tracker Newborn Feeding: Privacy">Privacy</a><a href="baby/terms-and-conditions.html" aria-label="Baby Tracker Newborn Feeding: Terms">Terms</a><a href="baby/subscription-policy.html" aria-label="Baby Tracker Newborn Feeding: Subscriptions">Subscriptions</a></div>
         </div>
-        <div class="card">
-          <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-          <h3>Instant response</h3>
-          <p>Native protocol implementations rather than generic bridges, so button presses land without lag.</p>
+        <div class="policy-row">
+          <h3>SnapRoom AI Interior Design</h3>
+          <div class="policy-links"><a href="snaphome/privacy-policy.html" aria-label="SnapRoom AI Interior Design: Privacy">Privacy</a><a href="snaphome/terms-of-use.html" aria-label="SnapRoom AI Interior Design: Terms">Terms</a><a href="snaphome/subscription-policy.html" aria-label="SnapRoom AI Interior Design: Subscriptions">Subscriptions</a><a href="snaphome/delete.html" aria-label="SnapRoom AI Interior Design: Delete account">Delete account</a></div>
         </div>
-        <div class="card">
-          <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-          <h3>Full keypad &amp; keyboard</h3>
-          <p>D-pad, volume, playback, channel keys and on-screen text entry so you can search without hunting letter by letter.</p>
+        <div class="policy-row">
+          <h3>Pure Scan Product Scanner</h3>
+          <div class="policy-links"><a href="purescan/privacy-policy.html" aria-label="Pure Scan Product Scanner: Privacy">Privacy</a><a href="purescan/terms-of-use.html" aria-label="Pure Scan Product Scanner: Terms">Terms</a><a href="purescan/subscription-policy.html" aria-label="Pure Scan Product Scanner: Subscriptions">Subscriptions</a></div>
         </div>
-        <div class="card">
-          <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
-          <h3>Free, with an honest upgrade</h3>
-          <p>Every app is free and ad-supported. An optional purchase removes ads and unlocks premium features — never a paywall on basic control.</p>
-        </div>
-        <div class="card">
-          <div class="card-ico"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
-          <h3>No account, ever</h3>
-          <p>No sign-up, no email, no profile. Your settings stay on your device.</p>
+        <div class="policy-row">
+          <h3>All other Zentrovaapps apps and games</h3>
+          <div class="policy-links"><a href="privacy-policy.html" aria-label="All other Zentrovaapps apps and games: Privacy">Privacy</a><a href="terms-and-conditions.html" aria-label="All other Zentrovaapps apps and games: Terms">Terms</a><a href="subscription-policy.html" aria-label="All other Zentrovaapps apps and games: Subscriptions">Subscriptions</a></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ================= COMPANY ================= -->
-  <section class="section" id="company" style="padding-top:0">
-    <div class="wrap">
-      <div class="company">
-        <span class="eyebrow">The company behind the apps</span>
-        <h2>Zentrovaapps (SMC-Private) Limited</h2>
-        <p class="lead" style="max-width:660px;margin-top:16px">
-          A registered Single Member Private Limited technology company incorporated under the Companies Act, 2017
-          and supervised by the Securities and Exchange Commission of Pakistan. We build mobile applications,
-          web platforms and UI/UX products for a global audience.
-        </p>
-      </div>
-    </div>
-  </section>
+    <section class="wrap support" id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Need help with an app?</h2>
+      <p>Tell us the app name, your phone model and what went wrong. We reply within two business days.</p>
+      <a class="btn" href="mailto:info@zentrovaapps.com">Email info@zentrovaapps.com</a>
+    </section>
+  </main>
 
-  <!-- ================= LEGAL ================= -->
-  <section class="section" id="legal" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Transparency</span>
-        <h2>Legal &amp; policies</h2>
-        <p class="lead">These policies apply to every application published by Zentrovaapps on Google Play. They are written to meet Google Play's User Data, Ads, Subscriptions and Monetisation policy requirements.</p>
-      </div>
-
-      <div class="legal-cards">
-        <a class="legal-card" href="https://zentrovaapps.com/privacy-policy.html">
-          <b>Privacy Policy</b>
-          <p>What our apps do and do not collect, how Google AdMob and Google Play Billing handle data, and the rights you can exercise.</p>
-          <em>Read the policy →</em>
-        </a>
-        <a class="legal-card" href="https://zentrovaapps.com/terms-and-conditions.html">
-          <b> of Use</b>
-          <p>The licence we grant you, acceptable use, third-party device compatibility, disclaimers and governing law.</p>
-          <em>Read the  →</em>
-        </a>
-        <a class="legal-card" href="https://zentrovaapps.com/subscription-policy.html">
-          <b>Subscription Policy</b>
-          <p>Plans, free trials, auto-renewal, price changes, how to cancel, and how refunds work through Google Play.</p>
-          <em>Read the policy →</em>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= SUPPORT ================= -->
-  <section class="section" id="support" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta-band">
-        <span class="eyebrow" style="justify-content:center">We answer every message</span>
-        <h2>Need help with an app?</h2>
-        <p>Tell us the app name, your phone model and the TV or streaming device you are trying to control, and we will get back to you within two business days.</p>
-        <a class="btn btn-primary" href="mailto:info@zentrovaapps.com">info@zentrovaapps.com</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot-grid">
-        <div class="foot-about">
-          <a class="brand" href="index.html">
-            <span class="brand-mark">Z</span>
-            <span>Zentrova<span class="grad">apps</span></span>
-          </a>
-          <p>Zentrovaapps (SMC-Private) Limited — universal smart-TV remote applications and custom software, built for a global audience.</p>
-        </div>
-        <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="#apps">Supported devices</a></li>
-            <li><a href="#features">Features</a></li>
-            <li><a href="#company">Company</a></li>
-            <li><a href="#support">Support</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="privacy-policy.html">Privacy Policy</a></li>
-            <li><a href="terms-and-conditions.html">Terms of Use</a></li>
-            <li><a href="subscription-policy.html">Subscription Policy</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Contact</h4>
-          <ul>
-            <li><a href="mailto:info@zentrovaapps.com">info@zentrovaapps.com</a></li>
-            <li><span class="muted" style="font-size:.9rem">We reply within two business days.</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="foot-bottom">
-        <span>© 2026 Zentrovaapps (SMC-Private) Limited. All rights reserved. · Incorporation No. 0344416</span>
-        <span>An independent developer, not affiliated with any device manufacturer.</span>
-      </div>
+    <div class="wrap foot-bottom">
+      <p>© 2026 Zentrovaapps. All rights reserved.</p>
+      <p>Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
-
-</div>
 </body>
 </html>
