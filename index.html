@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,12 +36,40 @@
       <p>Zentrovaapps makes Android apps that each do one everyday job well. Pick one to see how it works.</p>
     </div>
 
-    <div id="apps">
-      <ul class="strip">
-        <li class="ova"><a href="#ova"><span>Ova Period Tracker</span><img src="assets/ova-calendar.webp" width="810" height="1080" alt=""></a></li>
-        <li class="baby"><a href="#baby"><span>Baby Tracker Newborn Feeding</span><img src="assets/baby-feeding.webp" width="810" height="1080" alt=""></a></li>
-        <li class="snaproom"><a href="#snaproom"><span>SnapRoom AI Interior Design</span><img src="assets/snaproom-redesign.webp" width="810" height="1080" alt=""></a></li>
-        <li class="purescan"><a href="#purescan"><span>Pure Scan Product Scanner</span><img src="assets/purescan-score.webp" width="810" height="1080" alt=""></a></li>
+    <div class="wrap" id="apps">
+      <ul class="picks">
+        <li><a class="pick ova" href="#ova">
+          <span class="pick-text">
+            <img class="pick-icon" src="assets/icon-ova.webp" width="56" height="56" alt="">
+            <span class="pick-name">Ova Period Tracker</span>
+            <span class="pick-line">See when your next period is likely</span>
+          </span>
+          <span class="pick-shot"><img src="assets/ova-calendar.webp" width="810" height="1080" alt=""></span>
+        </a></li>
+        <li><a class="pick baby" href="#baby">
+          <span class="pick-text">
+            <img class="pick-icon" src="assets/icon-baby.webp" width="56" height="56" alt="">
+            <span class="pick-name">Baby Tracker Newborn Feeding</span>
+            <span class="pick-line">Log feeds, naps and diapers in seconds</span>
+          </span>
+          <span class="pick-shot"><img src="assets/baby-feeding.webp" width="810" height="1080" alt=""></span>
+        </a></li>
+        <li><a class="pick snaproom" href="#snaproom">
+          <span class="pick-text">
+            <img class="pick-icon" src="assets/icon-snaproom.webp" width="56" height="56" alt="">
+            <span class="pick-name">SnapRoom AI Interior Design</span>
+            <span class="pick-line">Restyle any room from one photo</span>
+          </span>
+          <span class="pick-shot"><img src="assets/snaproom-redesign.webp" width="810" height="1080" alt=""></span>
+        </a></li>
+        <li><a class="pick purescan" href="#purescan">
+          <span class="pick-text">
+            <img class="pick-icon" src="assets/icon-purescan.webp" width="56" height="56" alt="">
+            <span class="pick-name">Pure Scan Product Scanner</span>
+            <span class="pick-line">Know what is in food and cosmetics</span>
+          </span>
+          <span class="pick-shot"><img src="assets/purescan-score.webp" width="810" height="1080" alt=""></span>
+        </a></li>
       </ul>
     </div>
 
