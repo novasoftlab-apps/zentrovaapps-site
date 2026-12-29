@@ -93,14 +93,14 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="date">Last updated <time datetime="2026-12-29">December 29, 2026</time></p>
-    <p class="summary">Ova is an Android period and cycle tracker you can use without an Ova account. Your journal is stored on your device. You choose whether to import records from Health Connect, export a file, share dates with a partner, sign in, or use AI chat. Dates you share with a partner are stored online until one of you stops sharing. AI chat is off until you turn it on. If you agree, Ova counts which general screens are opened, never what you record.</p>
+    <p class="summary">Ova is an Android period and cycle tracker you can use without an Ova account. Your journal is stored on your device. You choose whether to import records from Health Connect, export a file, share with a partner, sign in, or use AI chat. What you share with a partner is stored online until one of you stops sharing. AI chat is off until you turn it on. If you agree, Ova counts which general screens are opened, never what you record.</p>
 
     <section aria-labelledby="records">
       <h2 id="records">Information Ova handles</h2>
       <ul>
         <li><strong>Cycle and journal records.</strong> Ova stores the period dates, flow, symptoms, pain, mood, sleep, activity, medicine logs, notes, and product changes you choose to enter. Depending on the tracking mode you use, records may also include ovulation tests, temperature readings, discharge, a due date, or postpartum and baby care notes.</li>
         <li><strong>Partner records.</strong> If you choose to follow a partner’s cycle, Ova stores the period dates, notes, and optional name or nickname you enter for them. They are handled like your own records and stay on your device. Only record information your partner has agreed to share with you.</li>
-        <li><strong>Your name and age.</strong> If you enter them, Ova greets you by name and uses your age to choose which features to show. For example, AI chat is only for adults. They are stored with your journal on your device and are not added to your account, usage statistics, or AI chat summary. If you share dates with a partner, your partner also sees your name. If you sign in with Google, Ova suggests the first name from your Google account.</li>
+        <li><strong>Your name and age.</strong> If you enter them, Ova greets you by name and uses your age to choose which features to show. For example, AI chat is only for adults. They are stored with your journal on your device and are not added to your account, usage statistics, or AI chat summary. If you share with a partner, your partner also sees your name. If you sign in with Google, Ova suggests the first name from your Google account.</li>
         <li><strong>App settings.</strong> Ova keeps the goals you choose, tracking preferences, reminder schedules, theme and widget choices, and your app lock setting on the device. Android verifies your screen lock or biometric credential when you enable app lock. Ova receives the authentication result.</li>
         <li><strong>Membership information.</strong> If you use Google Play Billing, Ova checks purchase and subscription status and keeps a recent membership verification on the device. Google Play handles checkout and payment details. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
       </ul>
@@ -115,7 +115,7 @@
         <li><strong>Signing in with Google.</strong> Google shares your name, email address, profile picture link, and an account identifier with Firebase. Ova does not receive your Google password.</li>
         <li><strong>Technical information.</strong> Firebase also handles sign-in dates, IP addresses, and device information to provide the service and prevent abuse.</li>
       </ul>
-      <p>Your account identifies you to Ova. It does not upload, sync, or back up your journal. The only records linked to it online are dates you choose to share with a partner. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></p>
+      <p>Your account identifies you to Ova. It does not upload, sync, or back up your journal. The only records linked to it online are those you choose to share with a partner. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></p>
     </section>
 
     <section aria-labelledby="usage">
@@ -149,10 +149,11 @@
       <h2 id="partner-sharing">Partner sharing</h2>
       <p>Partner sharing is optional and needs an Ova account on both phones. You enter your partner’s email address, choose what they can see, and give them a 6-digit code. The code works once, for 24 hours, and only for someone signed in with that confirmed email address.</p>
       <ul>
-        <li><strong>What is stored online.</strong> Your next period estimate, your latest period start and end dates, or both, depending on your choices, with your name (or your email address if you gave no name), your partner’s email address, account identifiers for both of you, the code, a random reference, and the times it was made and updated. Ova updates the dates when you change your records.</li>
-        <li><strong>What is never shared.</strong> Mood, symptoms, flow, notes, and all other journal records stay on your device.</li>
+        <li><strong>What is stored online.</strong> Only what you switch on. You can choose each of these separately: your next period estimate, your latest period start and end dates, your estimated fertile days and ovulation, and what you logged today for flow, mood, symptoms, pain, sleep, and activity. It is stored with your name (or your email address if you gave no name), your partner’s email address, account identifiers for both of you, the code, a random reference, and the times it was made and updated. Ova updates the copy when you open the app or change your records. Today’s logs are replaced or cleared the next time Ova updates it, and no history of them is kept in the share.</li>
+        <li><strong>Changing access.</strong> You can switch each item on or off at any time. Switching one off removes it from the online copy, and your partner sees it as locked. Your partner cannot change your records or your choices.</li>
+        <li><strong>What is never shared.</strong> Notes, medicine, discharge, temperature, test results, energy, symptoms you added yourself, and other text you typed stay on your device. Items you leave off are not sent.</li>
         <li><strong>Where it is stored.</strong> Google Cloud Firestore, part of Firebase, keeps this copy, encrypted in transit and at rest. It is separate from the encrypted journal on your device. Firebase App Check and Google Play Integrity check that requests come from a genuine copy of Ova.</li>
-        <li><strong>Stopping.</strong> Tap <strong>Stop sharing</strong> in <strong>Profile &gt; Partner sharing</strong> to delete the shared copy. If you stop viewing a partner’s dates, that share is deleted too. Deleting your account does the same, and deleting your local data deletes the dates you share. Your partner can remember or save what they saw. A code nobody used is deleted when you next open Partner sharing after it expires, or when you cancel it.</li>
+        <li><strong>Stopping.</strong> Tap <strong>Stop sharing</strong> in <strong>Profile &gt; Partner sharing</strong> to delete the shared copy. If you stop viewing what a partner shares, that share is deleted too. Deleting your account does the same, and deleting your local data deletes what you share. Your partner can remember or save what they saw. A code nobody used is deleted when you next open Partner sharing after it expires, or when you cancel it.</li>
       </ul>
       <p>Ova does not offer sharing to people who give an age under 16.</p>
     </section>
@@ -177,13 +178,13 @@
 
     <section aria-labelledby="retention">
       <h2 id="retention">Retention, deletion, and your choices</h2>
-      <p>Dates shared with a partner remain online until either of you stops sharing. Reported AI answers are kept as long as needed to review them. Personal tracker records remain on the device until you edit or delete them, reset Ova’s app storage, or uninstall the app. You can export your records or erase them from <strong>Profile &gt; Privacy &amp; data</strong>. Delete copies saved in other apps or storage locations separately. Original records in Health Connect and billing records held by Google Play are managed through those services.</p>
+      <p>What you share with a partner remains online until either of you stops sharing. Reported AI answers are kept as long as needed to review them. Personal tracker records remain on the device until you edit or delete them, reset Ova’s app storage, or uninstall the app. You can export your records or erase them from <strong>Profile &gt; Privacy &amp; data</strong>. Delete copies saved in other apps or storage locations separately. Original records in Health Connect and billing records held by Google Play are managed through those services.</p>
       <p>You can also contact the developer about privacy questions and rights available under applicable law. If you contact support, the developer uses the information you provide to respond to your request and retains it as needed to handle the request or meet legal obligations. For your privacy, keep health details out of your initial message.</p>
     </section>
 
     <section aria-labelledby="delete-account">
       <h2 id="delete-account">Deleting your Ova account</h2>
-      <p>In the app, open <strong>Profile &gt; Account &gt; Delete account</strong> and confirm it is you. Your sign-in details are removed from Firebase Authentication, and any dates shared through partner sharing are deleted. Google may keep backup copies for a limited time before they are erased.</p>
+      <p>In the app, open <strong>Profile &gt; Account &gt; Delete account</strong> and confirm it is you. Your sign-in details are removed from Firebase Authentication, and anything shared through partner sharing is deleted. Google may keep backup copies for a limited time before they are erased.</p>
       <p>If you no longer have the app, email <a href="mailto:support@zentrovaapps.com?subject=Delete%20my%20Ova%20account">support@zentrovaapps.com</a> from the address you signed up with and ask for your Ova account to be deleted.</p>
       <p>Deleting your account does not erase the journal on your device or cancel a Google Play subscription. Erase the journal in <strong>Profile &gt; Privacy &amp; data &gt; Delete my data</strong>, and cancel subscriptions in Google Play. <a href="delete-account.html">Full steps for deleting your account and data</a></p>
     </section>
